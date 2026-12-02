@@ -304,7 +304,7 @@ export async function getData(signal?: AbortSignal): Promise<AppData> {
     loadCsv(FILES.sleep, useDemo, signal),
     loadCsv(FILES.workouts, useDemo, signal),
     loadCsv(FILES.journal, useDemo, signal),
-    fetchText("plan.json", signal),
+    useDemo ? fetchText("demo/plan.json", signal) : fetchText("plan.json", signal).then((t) => t ?? fetchText("demo/plan.json", signal)),
   ]);
   if (c.source === "missing") throw new SyncError("Aucun export WHOOP trouvé", "physiological_cycles.csv introuvable dans data/ et data/demo/");
 

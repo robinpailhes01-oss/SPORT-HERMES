@@ -52,6 +52,7 @@ export function useTracking(opts: { demo: boolean; seed?: Partial<Tracking> | nu
       sessions: { ...(opts.seed?.sessions ?? {}), ...local.sessions },
       evening: mergeEvening(opts.seed?.evening ?? {}, local.evening),
       weights: { ...(opts.seed?.weights ?? {}), ...local.weights },
+      validatedWeeks: { ...(opts.seed?.validatedWeeks ?? {}), ...(local.validatedWeeks ?? {}) },
     }),
     [local, opts.seed],
   );
@@ -80,7 +81,16 @@ export function useTracking(opts: { demo: boolean; seed?: Partial<Tracking> | nu
     });
   }, []);
 
-  return { state, toggleSession, setNote, toggleEvening, setWeight };
+  const validateWeek = useCallback((weekId: string, day: DayKey | null) => {
+    setLocal((t) => {
+      const validatedWeeks = { ...(t.validatedWeeks ?? {}) };
+      if (day == null) delete validatedWeeks[weekId];
+      else validatedWeeks[weekId] = day;
+      return { ...t, validatedWeeks };
+    });
+  }, []);
+
+  return { state, toggleSession, setNote, toggleEvening, setWeight, validateWeek };
 }
 
 function mergeEvening(a: Tracking["evening"], b: Tracking["evening"]): Tracking["evening"] {
@@ -110,6 +120,13 @@ export function sessionMark(s: PlanSession, tracking: Tracking, today: DayKey): 
   const m = tracking.sessions[s.id] ?? { done: s.done, doneOn: s.doneOn, note: s.note ?? null };
   if (m.done && m.doneOn && m.doneOn > today) return { ...m, done: false, doneOn: null };
   return { note: s.note ?? null, ...m };
+}
+
+export type WeekStatus = "draft" | "proposed" | "validated";
+/** Statut effectif : validée dans l'app > statut écrit par le coach. */
+export function weekStatus(week: PlanWeek, tracking: Tracking): WeekStatus {
+  if (tracking.validatedWeeks?.[week.id]) return "validated";
+  return week.status ?? "validated";
 }
 
 export function weekProgress(week: PlanWeek, tracking: Tracking, today: DayKey) {

@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b",
-    "demo:generate": "node scripts/generate-demo.mjs"
+    "demo:generate": "node scripts/generate-demo.mjs",
+    "plan:build": "node scripts/build-plan.mjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.0",

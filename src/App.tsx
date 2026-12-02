@@ -37,7 +37,7 @@ export default function App() {
     (async () => {
       const data = await getData(ctrl.signal);
       // graines de démo (pesées, checklist du soir) seulement si les données sont de démo
-      const seed = data.whoop.demo || data.plan?.demo ? await getDemoTracking(ctrl.signal) : null;
+      const seed = data.plan?.demo ? await getDemoTracking(ctrl.signal) : null;
       setStatus({ kind: "ready", data, seed: seed as Partial<Tracking> | null });
     })().catch((e: unknown) => {
       if ((e as Error).name === "AbortError") return;

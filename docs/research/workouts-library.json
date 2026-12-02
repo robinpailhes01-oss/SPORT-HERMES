@@ -1,0 +1,1571 @@
+[
+ {
+  "id": "W001",
+  "source": "WYS Training (Willy Georges) – relayé par son compte perso",
+  "source_handle_or_site": "@iamwillgeorges (séance créditée @wys_training)",
+  "url": "https://www.instagram.com/p/De6LWMro62L/",
+  "date": "2026-10-25",
+  "title": "Mixed-modal Aerobic Power",
+  "format": "intervalles",
+  "duration_min": 35,
+  "movements": [
+   "SkiErg",
+   "Run",
+   "Row"
+  ],
+  "prescription": "3–4 sets : 500 m SkiErg / 60 s récup / 2 min run / 60 s récup / 500 m Row / 60 s récup / 2 min run. 3 min récup entre sets.",
+  "loads": "Allures de référence du coach : ergs 1'35–1'38/500 m, run 3'00–3'05/km ; à adapter (RPE 8–9, allure 3–5 km).",
+  "stimulus": "VO2max / puissance aérobie, répéter des efforts intenses en changeant de groupe musculaire, allures stables du 1er au dernier set.",
+  "equipment": [
+   "SkiErg",
+   "rameur",
+   "tapis ou extérieur"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning long",
+  "adaptation_robin": "3 sets = ~33 min. Allures Robin (5 km 21:40 ≈ 4'20/km) : run ~4'05–4'15/km ; ergs ~1'50–1'55/500 m. À 1800 m, viser RPE plutôt que l'allure (+5–10 s/km acceptable). Si pas de course possible (neige) : 2 min Echo bike à la place.",
+  "extraction": "légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W002",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (programme WYS HYROX)",
+  "url": "https://www.instagram.com/p/DeixTgOAFtm/",
+  "date": "2026-10-16",
+  "title": "Ergs + Sleds sous fatigue",
+  "format": "intervalles / for quality",
+  "duration_min": 30,
+  "movements": [
+   "Echo Bike",
+   "SkiErg",
+   "Sled Push",
+   "Row",
+   "Farmer Carry"
+  ],
+  "prescription": "Niveau Open : 2 sets de [1 min Echo Bike intense → 500 m SkiErg (plus vite que race pace) → 20–30 m Sled Push ; 2 min récup ; 1 min Echo Bike intense → 500 m Row (plus vite que race pace) → 160–200 m Farmer Carry]. 2 min récup entre sets. Cool-down 5–10 min row zone 2. (Pro : 2–3 sets, Débutant : 400 m ergs, 10–20 m sled, 120 m carry.)",
+  "loads": "Sled push Open 152/102 kg (H/F) ; Farmer 2×24/16 kg (Open), 2×32/24 kg (Pro).",
+  "stimulus": "Spécifique HYROX proche du race pace ; enchaîner ergs + stations sous fatigue, transitions rapides, Echo bike pour faire monter le cardio.",
+  "equipment": [
+   "Echo Bike",
+   "SkiErg",
+   "rameur",
+   "sled",
+   "2 kettlebells"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": true,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Sled push → 20 s Echo bike 'lourd' debout all-out + 10 walking lunges front-rack 2×22,5 kg (cuisses brûlantes comparables). Garder farmer 2×24 kg. 2 sets ≈ 25 min + cool-down.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W003",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS HYROX)",
+  "url": "https://www.instagram.com/p/DfG5YO3gMht/",
+  "date": "2026-10-30",
+  "title": "Ergs « Race Pace » + Station",
+  "format": "EMOM + sets",
+  "duration_min": 40,
+  "movements": [
+   "SkiErg",
+   "Row",
+   "Burpee Broad Jumps"
+  ],
+  "prescription": "Bloc 1 : EMOM 8 min, 40 s SkiErg max cals (1 tour/min, récup le reste) ; 2 min récup. Bloc 2 (Open) : 3–4 sets de 1000 m Row @ race pace enchaîné direct 20 m Burpee Broad Jumps ; 2 min récup entre sets. Bloc 3 : cool-down 2–3 min SkiErg + 2–3 min Row zone 2. (Pro : 4 sets, 30 m BBJ ; Débutant : EMOM 6, 3 sets, 15 m BBJ.)",
+  "loads": null,
+  "stimulus": "Ergs et station sous fatigue à intensité modérée, régularité d'une minute à l'autre, race pace maîtrisé, stations propres.",
+  "equipment": [
+   "SkiErg",
+   "rameur"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Faire 3 sets au bloc 2 pour tenir 35 min. Aucune adaptation matérielle.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W004",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS ATHLETE)",
+  "url": "https://www.instagram.com/p/DeQtlZhgIME/",
+  "date": "2026-10-09",
+  "title": "Metcon « Friday Intensity Shot »",
+  "format": "AMRAP courts + for time",
+  "duration_min": 20,
+  "movements": [
+   "Echo Bike",
+   "Shuttle Run",
+   "Bar Muscle-Up",
+   "DB Thruster",
+   "Burpee Box Jump Over"
+  ],
+  "prescription": "Partie 1 : 4 rounds d'AMRAP 1 min [12 cal Echo Bike sprint puis max shuttle runs 2×7,5 m], 2 min récup/round. 2 min récup. Partie 2 (RX) : for time 25 Bar Muscle-Ups, 25 DB Thrusters 2×22,5 kg, 25 Burpee Box Jump Over 24\", cap 8 min. (INT : 20 reps, SC : 10 BMU / 20 / 20.)",
+  "loads": "Echo bike 12/8 cal (RX), 15/11 (GX) ; DB thrusters 2×22,5/15 kg.",
+  "stimulus": "Intensité haute, sprint ; la légende du post parle d'un « Double EMOM » mais les slides montrent ce format — on retient les slides.",
+  "equipment": [
+   "Echo Bike",
+   "barre de traction",
+   "2 haltères",
+   "box"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Niveau INT : 20 BMU → 20 chest-to-bar pull-ups si BMU non maîtrisés ; thrusters 2×17,5–22,5 kg. Ajouter 15 min de force avant (ex. 5×3 front squat) pour une séance complète 35–40 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": "Écart légende/slides signalé."
+ },
+ {
+  "id": "W005",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS HYROX)",
+  "url": "https://www.instagram.com/p/Dc2j_ZHgoIB/",
+  "date": "2026-09-04",
+  "title": "HYROX × Ergs (intensité modérée)",
+  "format": "rounds for time + for time",
+  "duration_min": 45,
+  "movements": [
+   "Echo Bike",
+   "SkiErg",
+   "Sled Push",
+   "Row",
+   "Sled Pull",
+   "Bike Erg",
+   "Sandbag Lunges"
+  ],
+  "prescription": "Open : A) 3 rounds : 1'30 Echo Bike facile-modéré, 800 m SkiErg @ race pace ±5 s, 30 m Sled Push ; 3–4 min récup. B) 3 rounds : 1'30 Echo Bike, 800 m Row @ race pace ±5 s, 20 m Sled Pull ; 3–4 min récup. C) For time 40-32-24-16-8 cal Bike Erg + 5-4-3-2-1 sections de sandbag lunges (1 section = 8 m).",
+  "loads": "Sled push 152/102 kg, sled pull 103/78 kg, sandbag 20/10 kg (Open).",
+  "stimulus": "Gros focus sleds, enchaîner vite et propre, ergs légèrement sous race pace, Echo bike = récupération active.",
+  "equipment": [
+   "Echo Bike",
+   "SkiErg",
+   "rameur",
+   "Bike Erg",
+   "sled",
+   "sandbag"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": true,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Garder A + C seulement (~30 min). Sled push → 30 s Echo bike all-out ; sled pull → 15 bent-over rows barre 50 kg ; Bike Erg → Echo bike ; sandbag lunges → DB front-rack lunges 2×15 kg.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W006",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS HYROX)",
+  "url": "https://www.instagram.com/p/DdsuCNegAvw/",
+  "date": "2026-09-25",
+  "title": "HYROX « Race Attitude »",
+  "format": "fenêtres de 2 min en max distance",
+  "duration_min": 40,
+  "movements": [
+   "Row",
+   "Bike Erg / Run",
+   "Burpee Broad Jumps",
+   "SkiErg",
+   "Sled Pull"
+  ],
+  "prescription": "Bloc A : 2 min Row @ race pace ou + vite, 2 min Bike Erg (ou run), 2 min Burpee Broad Jumps ; récup active 2 min SkiErg ; puis ordre inverse ; 3 min récup. Bloc B : 2 min SkiErg, 2 min Bike Erg/run, 2 min Sled Pull ; récup active 2 min Row ; ordre inverse ; 3 min récup. Bloc C bonus : every 6 min × 3–4 : 200 m Ski + 1000 m Bike Erg (ou 500 m run) + 200 m Row plus vite que race pace, cap 4:30.",
+  "loads": "Sled pull Open 103/78 kg ou + lourd.",
+  "stimulus": "Tenir le race pace voire plus vite malgré la fatigue, transitions rapides, récup active en zone 2. Bloc C optionnel.",
+  "equipment": [
+   "rameur",
+   "SkiErg",
+   "Bike Erg",
+   "sled"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": true,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Faire A + B (~34 min) sans C. Bike Erg → Echo bike ; 2 min Sled Pull → 2 min alternés : 6 bent-over rows barre 50 kg + 20 m farmer 2×24 kg.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W007",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS ATHLETE)",
+  "url": "https://www.instagram.com/p/DdamncVAmtH/",
+  "date": "2026-09-18",
+  "title": "Shuttle Run / Handstand Walk / Squat Snatch",
+  "format": "5 × AMRAP 3 min",
+  "duration_min": 23,
+  "movements": [
+   "Shuttle Run",
+   "Handstand Walk",
+   "Squat Snatch"
+  ],
+  "prescription": "5 rounds, AMRAP 3 min : 5 shuttle runs + 15 m handstand walk + 5 shuttle runs, puis max reps squat snatch ; 2 min récup/round. Charges par round : 55 % / 62,5 % / 70 % / 77,5 % / 85 % du 1RM snatch.",
+  "loads": "% du 1RM squat snatch, progressifs.",
+  "stimulus": "Endurance de force sur un mouvement technique ; garder ≥1 min pour les max reps ; engagement 100 % sur chaque snatch.",
+  "equipment": [
+   "barre",
+   "plaques",
+   "espace 7,5 m"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "HSW → 4–8 shoulder taps en handstand contre le mur (option de scaling du post) ou 5 wall walks partiels. Si snatch 1RM inconnu, partir de 30/35/40/45/50 kg (à valider). Ajouter 8 min d'échauffement barre : séance 35 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W008",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS HYROX)",
+  "url": "https://www.instagram.com/p/DbND_a1AhBP/",
+  "date": "2026-07-25",
+  "title": "Compromised Run « Contraste de vitesse »",
+  "format": "sets for quality",
+  "duration_min": 50,
+  "movements": [
+   "Run",
+   "Sled Push",
+   "Burpee Broad Jumps"
+  ],
+  "prescription": "Échauffement 10 min + 1–2 sets de prépa. Séance Open : 3 sets de [400 m run plus vite que race pace, 20 m Sled Push, 800 m run @ race pace ; 1 min récup ; 800 m run @ race pace, 30 m BBJ, 400 m plus vite que race pace] ; 3–4 min de repos total entre sets. Cool-down 5–10 min.",
+  "loads": "Sled push 152/102 kg (Open).",
+  "stimulus": "Alterner portions plus rapides que le race pace et allure HYROX sous fatigue ; plus rapide ≠ sprint.",
+  "equipment": [
+   "piste/route ou tapis",
+   "sled"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": true,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Faire 2 sets (~30 min + 6 min échauffement). Sled push → 25 walking lunges DB front-rack 2×20 kg (ou 30 s Echo bike all-out). En hiver/neige : remplacer run par Echo bike/rameur en temps équivalents.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W009",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS ATHLETE)",
+  "url": "https://www.instagram.com/p/Da4eayeAh7z/",
+  "date": "2026-07-17",
+  "title": "Run & Dumbbell",
+  "format": "3 × for time (caps 11/10/9 min)",
+  "duration_min": 34,
+  "movements": [
+   "Run",
+   "DB Overhead Squat (1 bras)",
+   "DB Thruster (1 bras)"
+  ],
+  "prescription": "RX : For time (cap 11) : 400 m run, 21 DB OHS bras D, 21 bras G, 400 m run, 21 DB thrusters D, 21 G, 400 m run ; 2 min récup ; idem en 15 reps (cap 10) ; 2 min récup ; idem en 9 reps (cap 9).",
+  "loads": "1 haltère 22,5 kg (RX) / 25 kg (GX) / 17,5 kg (SC).",
+  "stimulus": "Intensité modérée ; trouver une allure de course qui permet d'enchaîner immédiatement sur l'haltère ; accélérer sur le dernier si bonnes sensations.",
+  "equipment": [
+   "1 haltère",
+   "course 400 m"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "mixte",
+  "adaptation_robin": "Niveau INT (15-12-9 reps, DB 22,5 kg ou 17,5 kg). Run → 500 m rameur si neige/verglas.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W010",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS ATHLETE)",
+  "url": "https://www.instagram.com/p/DckhxFwAlxi/",
+  "date": "2026-08-28",
+  "title": "Big E2MOM",
+  "format": "E2MOM",
+  "duration_min": 36,
+  "movements": [
+   "Bike Erg",
+   "Ring Muscle-Up",
+   "Row",
+   "Pistol",
+   "SkiErg",
+   "Wall Walk"
+  ],
+  "prescription": "Every 2:00 × 15/18 sets (INT) en alternant : A) 40 s Bike Erg facile-modéré + 3–4 Ring Muscle-Ups ; B) 40 s Row + 6–10 pistols alternés ; C) 40 s SkiErg + 3–4 wall walks. (RX : 5–6 RMU / 10–12 pistols / 5–6 wall walks, 18–21 sets.)",
+  "loads": null,
+  "stimulus": "Intensité modérée, gymnastique unbroken directement après l'erg, ≥30 s de récup par fenêtre.",
+  "equipment": [
+   "Bike Erg",
+   "rameur",
+   "SkiErg",
+   "anneaux"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning long",
+  "adaptation_robin": "15 sets = 30 min. RMU → 5 strict pull-ups + 5 ring/bar dips ; Bike Erg → Echo bike.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W011",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS HYROX)",
+  "url": "https://www.instagram.com/p/DcShSs6gvTB/",
+  "date": "2026-08-21",
+  "title": "HYROX Run 6 × 1000 m",
+  "format": "intervalles course",
+  "duration_min": 50,
+  "movements": [
+   "Run"
+  ],
+  "prescription": "Échauffement 15–20 min (footing, gammes, 3×3×60 m progressifs). 6 × 1000 m en negative split : 1) allure 10 km +10–15 s/km, 2) +5–10 s, 3) +0–5 s ; 3 min récup ; 4) +5–10 s, 5) +0–5 s, 6) −0–5 s. 75 s récup entre reps. Cool-down 5–10 min.",
+  "loads": null,
+  "stimulus": "Répéter des 1000 m à allure HYROX, économie de course, finir avec la sensation qu'un tour de plus était possible.",
+  "equipment": [
+   "piste/route ou tapis"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Version 35 min : 8 min échauffement + 4 × 1000 m (allure 10 km de Robin ≈ 4'30/km → 4'45, 4'40, 4'35, 4'25) + 3 min retour au calme. À 1800 m, ajouter ~5–10 s/km.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W012",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS ATHLETE)",
+  "url": "https://www.instagram.com/p/DbcgujlAkzv/",
+  "date": "2026-07-31",
+  "title": "Big EMOM",
+  "format": "EMOM",
+  "duration_min": 36,
+  "movements": [
+   "Row",
+   "Devil Press",
+   "SkiErg",
+   "DB Farmer Carry Box Step-Up",
+   "Shuttle Run",
+   "Wall Ball"
+  ],
+  "prescription": "EMOM 30–36 min (INT) : min 1 30 s Row facile-modéré ; min 2 4–5 Devil Press ; min 3 30 s SkiErg ; min 4 8–10 DB farmer box step-ups 20\" ; min 5 30 s shuttle run 7,5 m ; min 6 8–12 wall balls. (RX : 6–7 DP, 10–12 step-ups, 12–16 WB.)",
+  "loads": "Haltères 2×22,5/15 kg (RX/INT) ou 2×17,5/12,5 ; wall ball 9/6 kg.",
+  "stimulus": "Gérer les minutes faciles pour être frais sur les minutes 2-4-6, finies en <40 s.",
+  "equipment": [
+   "rameur",
+   "SkiErg",
+   "2 haltères",
+   "box 50 cm",
+   "wall ball"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": true,
+  "category": "mixte",
+  "adaptation_robin": "Wall balls → 10 DB thrusters 2×12,5 kg (ou 1 DB 20 kg goblet squat + push press). Devil press 2×17,5–22,5 kg. 30 min (5 tours).",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W013",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS HYROX)",
+  "url": "https://www.instagram.com/p/Dbuh9_aAvck/",
+  "date": "2026-08-07",
+  "title": "Double AMRAP's (off season)",
+  "format": "intervalles + 2 AMRAP",
+  "duration_min": 31,
+  "movements": [
+   "SkiErg",
+   "Row",
+   "Sled Push",
+   "DB Devil Press"
+  ],
+  "prescription": "Open : 30 s on/15 s off × 12 en alternant max cals SkiErg / max cals Row ; 2 min récup. AMRAP 9 min max cals SkiErg (facile-modéré), every 3:00 : 10–20 m Sled Push ; 2 min récup. AMRAP 9 min max cals Row, every 3:00 : 6–12 DB Devil Press.",
+  "loads": "Sled 152/102 kg (Open) ; devil press 2×12,5/7,5 kg (Open), 2×15/10 kg (Pro).",
+  "stimulus": "Entretenir les qualités HYROX en limitant la fatigue (off season) ; finir 'en ayant bien travaillé mais encore frais'.",
+  "equipment": [
+   "SkiErg",
+   "rameur",
+   "sled",
+   "2 haltères"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": true,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Sled push → toutes les 3 min : 20 m walking lunges DB 2×20 kg ou 15 s Echo bike all-out. Devil press 2×15 kg. Séance de choix pour un jour de fatigue modérée.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W014",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS HYROX)",
+  "url": "https://www.instagram.com/p/Dama8sqgnF0/",
+  "date": "2026-07-10",
+  "title": "VO2max Row / SkiErg",
+  "format": "EMOM",
+  "duration_min": 26,
+  "movements": [
+   "SkiErg",
+   "Row"
+  ],
+  "prescription": "3 sets d'EMOM 6 min, cals croissantes en alternant Ski/Row ; 4 min récup entre sets. Niveau 2 : min 1–2 12/9 cal, min 3–4 16/12, min 5–6 20/15 (H/F). Niveau 3 : 9→12→16 ; Niveau 1 : 16→20→24.",
+  "loads": null,
+  "stimulus": "VO2max ; choisir le niveau où les minutes 1–2 laissent 10–15 s de récup ; si on 'explose', 1 min de pause puis reprise.",
+  "equipment": [
+   "SkiErg",
+   "rameur"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Niveau 3 au début (altitude), niveau 2 ensuite. Ajouter 10 min de force (ex. 4×6 strict press) avant : 36–38 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W015",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS ATHLETE)",
+  "url": "https://www.instagram.com/p/DcAjTHwgpCd/",
+  "date": "2026-08-14",
+  "title": "Metcon Quality Sets",
+  "format": "sets for quality (cap 5 min)",
+  "duration_min": 25,
+  "movements": [
+   "Sled Pull",
+   "KB Front-Rack Walking Lunges",
+   "Strict HSPU",
+   "Bar Muscle-Up"
+  ],
+  "prescription": "3–4 sets (INT) : 15 m Sled Pull, 15 m KB front-rack walking lunges, 6 strict HSPU, 15 m lunges, 5 Bar Muscle-Ups ; cap 5 min/set, 2 min récup.",
+  "loads": "Sled (sled inclus) 125/85 kg INT, 150/100 RX ; KB 2×16 kg INT, 2×20 RX.",
+  "stimulus": "Pas de vitesse : enchaîner proprement, cible <5 min/set (≈4 min).",
+  "equipment": [
+   "sled",
+   "2 kettlebells",
+   "barre de traction"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": true,
+  "category": "mixte",
+  "adaptation_robin": "Sled pull → 10 bent-over rows barre 50–60 kg (tirage) ; HSPU → pike HSPU ou 8 strict press DB ; BMU → 6 chest-to-bar. 4 sets ≈ 26 min, ajouter un bloc force court.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W016",
+  "source": "WYS Training",
+  "source_handle_or_site": "@wys_training (WYS ATHLETE)",
+  "url": "https://www.instagram.com/p/DfY7e19ADP_/",
+  "date": "2026-11-06",
+  "title": "Metcon Compétition – Qualifier « Style »",
+  "format": "2 × AMRAP 10 min",
+  "duration_min": 25,
+  "movements": [
+   "Deadlift",
+   "Box Jump Over",
+   "Crossover (double-under croisé)",
+   "Handstand Walk",
+   "Double-Under",
+   "Legless Rope Climb"
+  ],
+  "prescription": "INT : AMRAP 10 : 12 deadlifts 80 kg / 24 box jump overs / 60 crossovers, 8 DL 100 kg / 16 BJO / 40 crossovers, 4 DL 120 kg / 8 BJO / 20 crossovers, puis max handstand walk ; 5 min récup. AMRAP 10 : 24 DL 100 kg, 48 box jumps, 120 double-unders, puis max legless rope climbs.",
+  "loads": "INT : 80/100/120 kg (H) ; RX 100/120/140 kg.",
+  "stimulus": "Mode compétition, élevé mais pas 100 % ; ≥90 s sur le mouvement final.",
+  "equipment": [
+   "barre",
+   "box",
+   "corde à sauter",
+   "corde de grimper"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Charges SC (60/80/100 kg) ; crossovers → double-unders ou single-unders ×1,5 (option du post) ; HSW → shoulder taps au mur ; legless rope climbs → max strict pull-ups. Probablement peu prioritaire (très gymnique).",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image) + légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W017",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgNM0wOFh-O/",
+  "date": "2026-11-27",
+  "title": "E5MOM Squat Cleans",
+  "format": "E5MOM",
+  "duration_min": 25,
+  "movements": [
+   "Squat Clean"
+  ],
+  "prescription": "Toutes les 5 min × 25 min : 5 squat cleans.",
+  "loads": "Au choix (non précisé).",
+  "stimulus": "Force/technique sous légère fatigue ; reps de qualité.",
+  "equipment": [
+   "barre"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "5 × 5 squat cleans à 60–65 kg (75–80 % du clean 80 kg) ; utiliser les 3–4 min restantes pour un superset hypertrophie (ex. 10 DB rows + 12 push-ups). 25 min + 8 min échauffement.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W018",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgbLNaNnNmQ/",
+  "date": "2026-12-02",
+  "title": "Back Squat 7 × 2",
+  "format": "force",
+  "duration_min": 20,
+  "movements": [
+   "Back Squat"
+  ],
+  "prescription": "Back squat 2-2-2-2-2-2-2.",
+  "loads": "Montée en charge.",
+  "stimulus": "Force maximale.",
+  "equipment": [
+   "rack",
+   "barre"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "force",
+  "adaptation_robin": "7×2 en montant jusqu'à ~80–82 kg (proche 3RM) ; enchaîner 12 min d'un court metcon (ex. VO2max Row/Ski WYS) pour 35–40 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W019",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgJQXrPjLcY/",
+  "date": "2026-11-25",
+  "title": "EMOM 25 – pull-ups lestés / Air Bike / medball",
+  "format": "EMOM",
+  "duration_min": 25,
+  "movements": [
+   "Strict Weighted Pull-up",
+   "Air Bike",
+   "Medball Side Toss"
+  ],
+  "prescription": "EMOM × 25 min : min 1 8 strict weighted pull-ups ; min 2 max cals air bike ; min 3 medball side toss côté D ; min 4 côté G ; min 5 repos.",
+  "loads": "Lest pull-ups au choix ; medball 20 lb (9 kg) H / 14 lb F.",
+  "stimulus": "Mixte force-tirage + sprint + rotation.",
+  "equipment": [
+   "barre de traction",
+   "ceinture de lest/haltère",
+   "Echo/Air bike",
+   "medball"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "mixte",
+  "adaptation_robin": "Lest 5–10 kg (ou pull-ups stricts sans lest si <8). Medball → rotations landmine/russian twist DB si pas de mur ; 25 min + échauffement.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W020",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgQ4QmMj-aD/",
+  "date": "2026-11-28",
+  "title": "Push Jerk / Ring Muscle-up descendant",
+  "format": "for time (ou pas)",
+  "duration_min": 15,
+  "movements": [
+   "Push Jerk",
+   "Ring Muscle-Up"
+  ],
+  "prescription": "For time, ou pas : 10-8-6-4-2 push jerks alternés avec 5-4-3-2-1 ring muscle-ups.",
+  "loads": "Push jerk 155/105 lb (70/48 kg).",
+  "stimulus": "Puissance overhead + gym.",
+  "equipment": [
+   "barre",
+   "rack",
+   "anneaux"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "Push jerk 55–60 kg ; RMU → 2× reps de strict pull-ups + dips. Ajouter avant un 5×3 back squat pour atteindre 35 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W021",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgC7-R2mr7h/",
+  "date": "2026-11-23",
+  "title": "« Checkpoint Kilo »",
+  "format": "AMRAP 40 min",
+  "duration_min": 40,
+  "movements": [
+   "Run",
+   "Double-Under",
+   "Farmer's Carry"
+  ],
+  "prescription": "AMRAP 40 min : 800 m run, 60 double-unders, 100 m farmer's carry.",
+  "loads": "Farmer : 2 × 50 lb (22,5 kg) H / 2 × 35 lb F.",
+  "stimulus": "Conditioning long aérobie, grip.",
+  "equipment": [
+   "course",
+   "corde",
+   "2 haltères"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning long",
+  "adaptation_robin": "AMRAP 30 min (+ échauffement 5–8 min). Farmer 2×24 kg KB (= poids Hyrox Open). Neige : 800 m run → 1000 m rameur.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W022",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/Df-2Z3-D7xQ/",
+  "date": "2026-11-21",
+  "title": "« SQT »",
+  "format": "3 rounds for time",
+  "duration_min": 12,
+  "movements": [
+   "Ground to Overhead",
+   "Shuttle Sprint"
+  ],
+  "prescription": "3 rounds for time : 10 ground to overhead, 200 m shuttle sprint (4 × 50 m).",
+  "loads": "95/65 lb (43/30 kg).",
+  "stimulus": "Court, intense, cyclique barre + sprint.",
+  "equipment": [
+   "barre",
+   "espace 50 m"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "43 kg OK. Shuttle 50 m indoor impossible → 20 cal Echo bike sprint. Combiner avec un bloc force (ex. 6×2 power clean & jerk) : 35 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W023",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgGqyuljHL4/",
+  "date": "2026-11-24",
+  "title": "« The Chief »",
+  "format": "5 × AMRAP 3 min",
+  "duration_min": 19,
+  "movements": [
+   "Power Clean",
+   "Push-up",
+   "Air Squat"
+  ],
+  "prescription": "Max rounds en 3 min : 3 power cleans, 6 push-ups, 9 air squats ; 1 min repos ; × 5 cycles.",
+  "loads": "135/95 lb (61/43 kg).",
+  "stimulus": "Benchmark puissance-endurance.",
+  "equipment": [
+   "barre"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Power clean 55–60 kg. Précéder de 12–15 min de force (ex. 4×5 bench press @ 55 kg) : séance 35–38 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W024",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgYjV8XGoMH/",
+  "date": "2026-12-01",
+  "title": "Bench Press + C2B puis KB swings/burpees",
+  "format": "force-hypertrophie + for time",
+  "duration_min": 30,
+  "movements": [
+   "Bench Press",
+   "Chest-to-Bar Pull-up",
+   "Kettlebell Swing",
+   "Burpee"
+  ],
+  "prescription": "5 rounds pas pour le temps : 10 bench press + max chest-to-bar pull-ups ; repos au besoin, puis 3 rounds for time : 30 KB swings, 15 burpees.",
+  "loads": "Bench au choix ; KB 53/35 lb (24/16 kg).",
+  "stimulus": "Hypertrophie haut du corps puis conditioning court.",
+  "equipment": [
+   "banc",
+   "barre",
+   "barre de traction",
+   "kettlebell"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "hypertrophie",
+  "adaptation_robin": "Bench 5×10 @ 50–52,5 kg (Robin 60×7–10) ; C2B max−2 (pas à l'échec) ; KB 24 kg. ~32 min. Séance idéale prise de masse.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W025",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/Df3J11IGrhH/",
+  "date": "2026-11-18",
+  "title": "5 intervalles Power Clean + 400 m",
+  "format": "intervalles",
+  "duration_min": 25,
+  "movements": [
+   "Power Clean",
+   "Run"
+  ],
+  "prescription": "5 intervalles : 5 power cleans + 400 m run ; repos au besoin entre intervalles. Légende : clean à 75–80 % du 1RM, seul le 400 m est chronométré.",
+  "loads": "75–80 % 1RM clean.",
+  "stimulus": "Puissance + vitesse sous fatigue.",
+  "equipment": [
+   "barre",
+   "course 400 m"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "Power clean 60–64 kg ; 400 m → 500 m rameur si neige ; repos ~2 min. 25 min + échauffement.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W026",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/Df7PY2ulIil/",
+  "date": "2026-11-20",
+  "title": "« Chelsea »",
+  "format": "EMOM 30",
+  "duration_min": 30,
+  "movements": [
+   "Pull-up",
+   "Push-up",
+   "Air Squat"
+  ],
+  "prescription": "EMOM 30 min : 5 pull-ups, 10 push-ups, 15 air squats. Légende : si on décroche, continuer 30 min et compter les rounds.",
+  "loads": "Poids du corps.",
+  "stimulus": "Volume gymnique aérobie.",
+  "equipment": [
+   "barre de traction"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning long",
+  "adaptation_robin": "Bonne séance 'jour sans matériel'. Pour l'hypertrophie : gilet lesté si dispo ou pompes déficit. 30 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W027",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DgU48UUG5VH/",
+  "date": "2026-11-30",
+  "title": "3 × 1 mile",
+  "format": "for time",
+  "duration_min": 25,
+  "movements": [
+   "Run"
+  ],
+  "prescription": "For time : 3 × 1 mile (1,6 km) ; légende : repos au besoin entre chaque.",
+  "loads": null,
+  "stimulus": "Endurance-vitesse seuil.",
+  "equipment": [
+   "course"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning long",
+  "adaptation_robin": "3 × 1600 m @ ~4'20–4'25/km, 2–3 min récup. Altitude : RPE 8. Neige → 3 × 2000 m rameur.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W028",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/Df0hv1NGjjH/",
+  "date": "2026-11-17",
+  "title": "Overhead Squat 5 × 8",
+  "format": "force",
+  "duration_min": 15,
+  "movements": [
+   "Overhead Squat"
+  ],
+  "prescription": "Overhead squat 8-8-8-8-8.",
+  "loads": "Au choix.",
+  "stimulus": "Force-stabilité overhead, mobilité, base snatch.",
+  "equipment": [
+   "barre",
+   "rack"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "force",
+  "adaptation_robin": "5×8 OHS 30–40 kg puis 20 min d'un metcon (ex. Run & Dumbbell WYS version courte ou Double AMRAP).",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W029",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/DfpjLd_Gt7E/",
+  "date": "2026-11-13",
+  "title": "4 intervalles BMU / DB lunges / 600 m",
+  "format": "4 intervalles for time",
+  "duration_min": 28,
+  "movements": [
+   "Bar Muscle-Up",
+   "DB Lunge",
+   "Run"
+  ],
+  "prescription": "4 intervalles, chacun for time : 6 bar muscle-ups, 18 pas de fentes haltères, 600 m run ; repos au besoin.",
+  "loads": "DB 50 lb (22,5 kg) H / 35 lb F.",
+  "stimulus": "Mixte gym + jambes + course.",
+  "equipment": [
+   "barre",
+   "2 haltères",
+   "course"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "mixte",
+  "adaptation_robin": "BMU → 8 chest-to-bar ; DB 2×22,5 kg ; 600 m → 750 m rameur si neige. ~28 min.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W030",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/Dfszw5Ej4Ja/",
+  "date": "2026-11-14",
+  "title": "Power Clean & Jerk 7 × 2",
+  "format": "force/haltéro",
+  "duration_min": 20,
+  "movements": [
+   "Power Clean & Jerk"
+  ],
+  "prescription": "Power clean & jerk 2-2-2-2-2-2-2.",
+  "loads": "Montée en charge.",
+  "stimulus": "Puissance olympique.",
+  "equipment": [
+   "barre",
+   "plaques"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "Monter jusqu'à ~70–75 kg propre ; puis 12–15 min de conditioning (ex. The Chief 3 cycles).",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W031",
+  "source": "CrossFit Linchpin (Pat Sherwood)",
+  "source_handle_or_site": "@crossfitlinchpin",
+  "url": "https://www.instagram.com/p/Dfw4lELm9VF/",
+  "date": "2026-11-16",
+  "title": "Chin-ups / C2B + 30 min Air Bike",
+  "format": "force-volume + aérobie",
+  "duration_min": 45,
+  "movements": [
+   "Chin-up",
+   "Strict Chest-to-Bar",
+   "Bear Hug Carry",
+   "Air Bike"
+  ],
+  "prescription": "15-12-9-6-3 reps, pas pour le temps : chin-ups, strict chest-to-bar, 50 m bear hug carry après chaque ; repos, puis max calories en 30 min d'air bike.",
+  "loads": "Objet et charge du carry au choix.",
+  "stimulus": "Volume tirage (hypertrophie dos) + zone 2/aérobie long.",
+  "equipment": [
+   "barre de traction",
+   "sac/haltère",
+   "Echo/Air bike"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "hypertrophie",
+  "adaptation_robin": "Partie 1 (~12 min) + 20 min Echo bike zone 2–3 = 35 min. Bear hug carry → DB/KB goblet carry 32 kg ou sandbag.",
+  "extraction": "post Instagram (texte des slides du carrousel, lu sur l'image)",
+  "notes": null
+ },
+ {
+  "id": "W032",
+  "source": "Training Think Tank (TTT Compete)",
+  "source_handle_or_site": "@trainingthinktank",
+  "url": "https://www.instagram.com/p/Dfzr1v7kYWd/",
+  "date": "2026-11-16",
+  "title": "TTB / Bike Erg / Sandbag Carry 3-2-1",
+  "format": "intervalles max reps",
+  "duration_min": 17,
+  "movements": [
+   "Toes to Bar",
+   "Bike Erg",
+   "Sandbag Carry"
+  ],
+  "prescription": "Max reps : 3 min toes to bar, 3 min bike erg cals, 1 min sandbag carry ; repos 1 min ; 2 min TTB, 2 min bike, 1 min carry ; repos 1 min ; 1 min TTB, 1 min bike, 1 min carry. 5 ft de carry = 1 rep.",
+  "loads": "Sandbag 150/100 lb (68/45 kg).",
+  "stimulus": null,
+  "equipment": [
+   "barre",
+   "Bike Erg",
+   "sandbag"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Bike Erg → Echo bike ; sandbag 68 kg → 2 KB 32 kg en farmer ou 1 DB lourd en bear hug. TTB → hanging knee raises si besoin. 17 min : coupler avec 15 min de force (ex. 5×3 back squat).",
+  "extraction": "légende Instagram + slide",
+  "notes": null
+ },
+ {
+  "id": "W033",
+  "source": "Training Think Tank (TTT Compete)",
+  "source_handle_or_site": "@trainingthinktank",
+  "url": "https://www.instagram.com/p/DfmwFsvkVmU/",
+  "date": "2026-11-11",
+  "title": "Cycle Test – every 5 min × 5",
+  "format": "E5MOM × 5",
+  "duration_min": 25,
+  "movements": [
+   "Shuttle Run",
+   "Double-Under",
+   "Row"
+  ],
+  "prescription": "Toutes les 5 min × 5 sets : 10 shuttle runs, 75 double-unders, puis max calories rameur jusqu'à 4:00.",
+  "loads": null,
+  "stimulus": "Test/retest de cycle : trouver une allure tenable sur les 5 sets, sans dégradation.",
+  "equipment": [
+   "espace navette",
+   "corde",
+   "rameur"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning long",
+  "adaptation_robin": "Distance de navette non précisée dans le post. À refaire en test à 6–8 semaines d'écart (comme TTT). 25 min + 8 min échauffement.",
+  "extraction": "légende Instagram + slide",
+  "notes": "Distance de shuttle run non indiquée."
+ },
+ {
+  "id": "W034",
+  "source": "Training Think Tank – TTT Throwdown",
+  "source_handle_or_site": "@trainingthinktank",
+  "url": "https://www.instagram.com/p/DfFaAkeRZgC/",
+  "date": "2026-10-29",
+  "title": "TTT Throwdown 363",
+  "format": "for time (cap 27 min)",
+  "duration_min": 27,
+  "movements": [
+   "Run",
+   "Power Snatch",
+   "Barbell OH Walking Lunge"
+  ],
+  "prescription": "RX : 1 mile run, puis 3 rounds de 10 power snatch + 50 ft (15 m) OH walking lunge barre, puis 1 mile run. Cap 27 min. (Masters 55+ : 1200 m runs, 95/65 lb.)",
+  "loads": "135/95 lb (61/43 kg) RX.",
+  "stimulus": null,
+  "equipment": [
+   "barre",
+   "course"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "mixte",
+  "adaptation_robin": "Barre 43 kg (charge masters, adaptée à Robin) ; runs 1200 m. ~25 min + échauffement.",
+  "extraction": "légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W035",
+  "source": "Training Think Tank – TTT Throwdown",
+  "source_handle_or_site": "@trainingthinktank",
+  "url": "https://www.instagram.com/p/DezNnQQxX_Z/",
+  "date": "2026-10-22",
+  "title": "TTT Throwdown 362",
+  "format": "AMRAP 13 min",
+  "duration_min": 13,
+  "movements": [
+   "Ring Muscle-Up / Shoulder to Overhead",
+   "Front Squat",
+   "Lateral Burpee Over Bar"
+  ],
+  "prescription": "Version intermédiaire : AMRAP 13 min de 7 shoulder to overhead, 7 front squats, 9 lateral burpees over bar (RX remplace S2OH par ring muscle-ups ; options 3 BMU ou 8 C2B).",
+  "loads": "135/95 lb (61/43 kg) intermédiaire.",
+  "stimulus": null,
+  "equipment": [
+   "barre"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Barre 50–55 kg. Précéder d'un bloc force (ex. 5×5 front squat) pour 35 min.",
+  "extraction": "légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W036",
+  "source": "HWPO (Mat Fraser) – Pro Track, relayé par un athlète",
+  "source_handle_or_site": "@brookslaich (mention @hwpotraining)",
+  "url": "https://www.instagram.com/p/DfloB-fBd8E/",
+  "date": "2026-11-11",
+  "title": "« Flight Simulator »",
+  "format": "for time",
+  "duration_min": 10,
+  "movements": [
+   "Double-Under"
+  ],
+  "prescription": "For time : 5-10-15-…-50-…-15-10-5 double-unders (500 au total). Chaque set unbroken sinon on recommence le set ; pause obligatoire entre sets.",
+  "loads": null,
+  "stimulus": "Endurance mollets/avant-bras, précision sous fatigue.",
+  "equipment": [
+   "corde à sauter"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Finisher de 8–12 min après un bloc force/hypertrophie. Mollets : utile en prévention (cf. étude HYROX citée par WYS).",
+  "extraction": "légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W037",
+  "source": "Mayhem Athlete (Rich Froning)",
+  "source_handle_or_site": "@mayhemathlete",
+  "url": "https://www.instagram.com/p/DgabdLpRZW6/",
+  "date": "2026-12-01",
+  "title": "« Ball Out » (Arsenal 03)",
+  "format": "for time",
+  "duration_min": 10,
+  "movements": [
+   "Wall Ball",
+   "Row (cal)"
+  ],
+  "prescription": "27-21-15-9 : wall ball, calories rameur.",
+  "loads": "Standards dans l'app Mayhem (non publiés).",
+  "stimulus": null,
+  "equipment": [
+   "wall ball",
+   "rameur"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": true,
+  "category": "conditioning court",
+  "adaptation_robin": "Sans wall ball : DB thrusters (1 DB 15 kg ou 2×12,5 kg) — ou si wall ball 9 kg dispo, idéal Hyrox. Combiner avec 20 min de force.",
+  "extraction": "légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W038",
+  "source": "Mayhem Athlete – workout relayé par un athlète",
+  "source_handle_or_site": "@maikel_train (mention @mayhemathlete)",
+  "url": "https://www.instagram.com/p/Df5BDrqtMDX/",
+  "date": "2026-11-18",
+  "title": "« Eastern Redbud »",
+  "format": "for time",
+  "duration_min": 20,
+  "movements": [
+   "Box Jump",
+   "Deadlift",
+   "Hang Power Clean",
+   "Shoulder to Overhead",
+   "Power Clean & Jerk"
+  ],
+  "prescription": "For time : 10 box jumps, 50 deadlifts, 10 BJ, 40 hang power cleans, 10 BJ, 30 shoulder to overhead, 10 BJ, 20 power clean & jerk, 10 BJ.",
+  "loads": "115/75 lb (52/34 kg) ; box 30/24\".",
+  "stimulus": null,
+  "equipment": [
+   "barre",
+   "box"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "mixte",
+  "adaptation_robin": "Barre 45–50 kg, box 24\". ~20 min + échauffement 10 min.",
+  "extraction": "légende Instagram",
+  "notes": "Source secondaire (repost d'athlète)."
+ },
+ {
+  "id": "W039",
+  "source": "PRVN – entraînement pour un event XENOM (post XENOM avec PRVN)",
+  "source_handle_or_site": "@xenomglobal (collab @prvnfitness)",
+  "url": "https://www.instagram.com/p/DfuXuZ-jUm8/",
+  "date": "2026-11-14",
+  "title": "XENOM Event 002 Training (PRVN)",
+  "format": "intervalles croissants",
+  "duration_min": 18,
+  "movements": [
+   "Wall Walk",
+   "Rope Climb",
+   "Echo Bike"
+  ],
+  "prescription": "Intervalles de 1:30, 2:00, 2:30, 3:00 avec repos égal : 2 wall walks + 1 rope climb puis max cal Echo bike ; ajouter 2 wall walks + 1 rope climb à chaque intervalle (~30 s par set pour garder ~1:00 de bike).",
+  "loads": null,
+  "stimulus": "Gestion gym + bike sous fatigue.",
+  "equipment": [
+   "corde",
+   "Echo bike"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Rope climb → 3 strict pull-ups si pas de corde. 18 min : ajouter un bloc force.",
+  "extraction": "légende Instagram",
+  "notes": null
+ },
+ {
+  "id": "W040",
+  "source": "Hunter McIntyre (3× champion du monde HYROX) – publié par Morning Chalk Up",
+  "source_handle_or_site": "morningchalkup.com",
+  "url": "https://morningchalkup.com/2023/11/30/hunter-mcintyres-workout-of-the-week/",
+  "date": "2023-11-30",
+  "title": "Hunter McIntyre Workout of the Week",
+  "format": "rounds continus",
+  "duration_min": 35,
+  "movements": [
+   "Run",
+   "SkiErg",
+   "Sled Push",
+   "Recovery Run"
+  ],
+  "prescription": "4–6 rounds : 3 min run, 2 min SkiErg, 1 min sled push au poids course HYROX, 1 min run de récupération ; pas de repos supplémentaire.",
+  "loads": "Sled au poids HYROX.",
+  "stimulus": "Race pace ou plus vite à chaque station, negative split round après round, stations proches.",
+  "equipment": [
+   "course",
+   "SkiErg",
+   "sled"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": true,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "5 rounds = 35 min. Sled push 1 min → 1 min alternant 20 m walking lunges DB 2×20 kg + 10 s Echo bike all-out ; ou 1 min Echo bike en résistance maximale. Run 3 min → 3 min Echo bike/rameur si neige.",
+  "extraction": "article web",
+  "notes": null
+ },
+ {
+  "id": "W041",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261202",
+  "date": "2026-12-02",
+  "title": "Back Squat 5 × 5",
+  "format": "force",
+  "duration_min": 20,
+  "movements": [
+   "Back Squat"
+  ],
+  "prescription": "Back squat 5-5-5-5-5 lourd.",
+  "loads": null,
+  "stimulus": "Force.",
+  "equipment": [
+   "rack",
+   "barre"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "force",
+  "adaptation_robin": "5×5 à 70–72,5 kg (~85 % du 3RM) puis 12–15 min de conditioning (VO2max Row/Ski).",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W042",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261128",
+  "date": "2026-11-28",
+  "title": "Row / Front-rack Lunge / Max Row",
+  "format": "4 rounds sur clock 12 min",
+  "duration_min": 12,
+  "movements": [
+   "Row",
+   "DB Front-Rack Walking Lunge"
+  ],
+  "prescription": "Sur 12 min : 4 rounds de 15 cal row (H) + 15 m (50 ft) walking lunges DB front-rack 2×50 lb, puis max cal rameur dans le temps restant. Objectif 4 rounds ≤ 9 min.",
+  "loads": "DB 2×22,5 kg (H).",
+  "stimulus": null,
+  "equipment": [
+   "rameur",
+   "2 haltères"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "Hyrox-spécifique",
+  "adaptation_robin": "Proche Hyrox (row + lunges). Ajouter un bloc force 20 min pour 35 min.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W043",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261127",
+  "date": "2026-11-27",
+  "title": "DU / barbell complex / TTB",
+  "format": "for time",
+  "duration_min": 20,
+  "movements": [
+   "Double-Under",
+   "Power Clean",
+   "Front Squat",
+   "Push Press",
+   "Thruster",
+   "Toes to Bar"
+  ],
+  "prescription": "For time : 100 DU, 7 complexes, 25 TTB, 7 complexes, 25 TTB, 7 complexes, 100 DU. Complexe unbroken = power clean + front squat + push press + thruster.",
+  "loads": "115/75 lb (52/34 kg).",
+  "stimulus": null,
+  "equipment": [
+   "barre",
+   "corde",
+   "barre de traction"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "mixte",
+  "adaptation_robin": "Barre 45–50 kg. Combine haltéro + gym + cardio : idéal 'mixte' 30 min avec échauffement.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W044",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261124",
+  "date": "2026-11-24",
+  "title": "« Owen » (Hero)",
+  "format": "5 rounds for time",
+  "duration_min": 40,
+  "movements": [
+   "Back Squat",
+   "Run"
+  ],
+  "prescription": "5 rounds : 24 back squats au poids de corps, 800 m run.",
+  "loads": "Poids de corps (int. : ¾ PdC).",
+  "stimulus": "Hero WOD long.",
+  "equipment": [
+   "rack",
+   "barre",
+   "course"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning long",
+  "adaptation_robin": "Version 35 min : 4 rounds, 24 back squats 50–55 kg, 600 m run (ou 3 rounds options débutant). Altitude : RPE.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W045",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261123",
+  "date": "2026-11-23",
+  "title": "Power Snatch 7 × 3",
+  "format": "haltéro",
+  "duration_min": 20,
+  "movements": [
+   "Power Snatch"
+  ],
+  "prescription": "Power snatch 3×7, départ 70–75 % 1RM, petites montées, 2–3 min repos.",
+  "loads": "70–75 % 1RM →",
+  "stimulus": null,
+  "equipment": [
+   "barre"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "7×3 en technique puis 12 min de metcon court (ex. Ball Out adapté).",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W046",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261121",
+  "date": "2026-11-21",
+  "title": "Row / Suitcase Carry / Sit-ups",
+  "format": "3 rounds for time",
+  "duration_min": 15,
+  "movements": [
+   "Row",
+   "Suitcase Carry",
+   "GHD Sit-up"
+  ],
+  "prescription": "3 rounds : 500 m row (<2:30), 200 m suitcase carry 50 lb, 15 GHD sit-ups.",
+  "loads": "DB 22,5 kg.",
+  "stimulus": null,
+  "equipment": [
+   "rameur",
+   "haltère",
+   "GHD"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "GHD → 20 AbMat sit-ups (option intermédiaire/débutant). ~15 min + bloc force.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W047",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261120",
+  "date": "2026-11-20",
+  "title": "Split Jerk + OHS AMRAP 5",
+  "format": "AMRAP 5",
+  "duration_min": 5,
+  "movements": [
+   "Split Jerk",
+   "Overhead Squat"
+  ],
+  "prescription": "AMRAP 5 min : 5 split jerks + 5 overhead squats à 75 % du 1RM split jerk.",
+  "loads": "75 % 1RM jerk.",
+  "stimulus": null,
+  "equipment": [
+   "barre",
+   "rack"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "Monter d'abord à un jerk lourd (10 min), puis AMRAP 5 ; finir par 15 min hypertrophie (bench/rows).",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W048",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261118",
+  "date": "2026-11-18",
+  "title": "Box Jump / 800 m / Hang Power Clean",
+  "format": "for time 21-15-9",
+  "duration_min": 30,
+  "movements": [
+   "Box Jump",
+   "Run",
+   "Hang Power Clean"
+  ],
+  "prescription": "21 box jumps, 800 m run, 21 hang power cleans 135 lb ; 15 BJ, 800 m, 15 HPC 155 lb ; 9 BJ, 800 m, 9 HPC 185 lb.",
+  "loads": "61/70/84 kg (H) ; int. : runs 600 m, charges plus légères.",
+  "stimulus": null,
+  "equipment": [
+   "box",
+   "barre",
+   "course"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "mixte",
+  "adaptation_robin": "Charges 50/55/60 kg, runs 600 m. ~28 min.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W049",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261117",
+  "date": "2026-11-17",
+  "title": "Front Squat 5 × 3",
+  "format": "force",
+  "duration_min": 18,
+  "movements": [
+   "Front Squat"
+  ],
+  "prescription": "Front squat 3-3-3-3-3, ≥70 % 1RM, 3–4 min repos.",
+  "loads": "≥70 % 1RM",
+  "stimulus": null,
+  "equipment": [
+   "rack",
+   "barre"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "force",
+  "adaptation_robin": "5×3 à 65–70 kg puis 15 min de conditioning.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W050",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261116",
+  "date": "2026-11-16",
+  "title": "Rope Climb + Max Bench",
+  "format": "5 rounds",
+  "duration_min": 30,
+  "movements": [
+   "Rope Climb",
+   "Bench Press"
+  ],
+  "prescription": "5 rounds : 3 rope climbs 15 ft + 1 série max bench ; 3 min repos entre rounds.",
+  "loads": "Bench int. : ¾ PdC.",
+  "stimulus": null,
+  "equipment": [
+   "corde",
+   "banc",
+   "barre"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "hypertrophie",
+  "adaptation_robin": "Bench 50 kg max reps (arrêt 1–2 reps avant échec) ; rope climb → 5 strict pull-ups. ~30 min. Bon pour la prise de masse.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W051",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261113",
+  "date": "2026-11-13",
+  "title": "Deadlift 5-3-1 × 3 vagues",
+  "format": "force",
+  "duration_min": 20,
+  "movements": [
+   "Deadlift"
+  ],
+  "prescription": "Deadlift 5-3-1 ×3, départ ~70 % 1RM et monter à chaque vague.",
+  "loads": null,
+  "stimulus": null,
+  "equipment": [
+   "barre"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "force",
+  "adaptation_robin": "Puis 12–15 min conditioning (ex. 3 rounds Mixed-Modal WYS raccourci).",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W052",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261109",
+  "date": "2026-11-09",
+  "title": "« Helen »",
+  "format": "3 rounds for time",
+  "duration_min": 12,
+  "movements": [
+   "Run",
+   "Kettlebell Swing",
+   "Pull-up"
+  ],
+  "prescription": "3 rounds : 400 m run, 21 KB swings 24 kg, 12 pull-ups.",
+  "loads": "KB 24 kg (H).",
+  "stimulus": "Benchmark.",
+  "equipment": [
+   "kettlebell",
+   "barre de traction",
+   "course"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Faire après un bloc force (ex. 5×5 bench). Run → 500 m rameur si neige.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W053",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261106",
+  "date": "2026-11-06",
+  "title": "« Fight Gone Bad »",
+  "format": "3 rounds de 5 × 1 min",
+  "duration_min": 17,
+  "movements": [
+   "Wall Ball",
+   "Sumo Deadlift High Pull",
+   "Box Jump",
+   "Push Press",
+   "Row"
+  ],
+  "prescription": "3 rounds, 1 min par station max reps : wall balls, SDHP, box jumps, push press, calories rameur ; 1 min repos entre rounds.",
+  "loads": "Charges standard CrossFit (non détaillées dans le résumé).",
+  "stimulus": null,
+  "equipment": [
+   "wall ball",
+   "barre",
+   "box",
+   "rameur"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": true,
+  "category": "conditioning court",
+  "adaptation_robin": "Wall ball → DB thrusters 2×12,5 kg. 17 min + bloc force.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W054",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261104",
+  "date": "2026-11-04",
+  "title": "Pull-ups + Squat Cleans AMRAP 12",
+  "format": "AMRAP 12",
+  "duration_min": 12,
+  "movements": [
+   "Pull-up",
+   "Squat Clean"
+  ],
+  "prescription": "AMRAP 12 : 15 pull-ups, 3 squat cleans 245/165 lb (int. : 10 pull-ups, 175/115 lb).",
+  "loads": "Int. 175 lb (79 kg).",
+  "stimulus": null,
+  "equipment": [
+   "barre",
+   "barre de traction"
+  ],
+  "fits_30_40min": "adaptable",
+  "needs_sled_or_wallball": false,
+  "category": "haltéro",
+  "adaptation_robin": "Squat clean 60–65 kg (Robin clean 80 kg), 10 pull-ups. Précéder de 15 min hypertrophie.",
+  "extraction": "page web (résumé)",
+  "notes": null
+ },
+ {
+  "id": "W055",
+  "source": "CrossFit.com (WOD officiel)",
+  "source_handle_or_site": "crossfit.com",
+  "url": "https://www.crossfit.com/261102",
+  "date": "2026-11-02",
+  "title": "Air Bike pyramide",
+  "format": "intervalles",
+  "duration_min": 20,
+  "movements": [
+   "Air Bike"
+  ],
+  "prescription": "Max cal : 15 s, 30 s, 45 s, 60 s, 45 s, 30 s, 15 s ; repos de 45 s à 3 min puis décroissant.",
+  "loads": null,
+  "stimulus": "Anaérobie/puissance.",
+  "equipment": [
+   "Echo/Air bike"
+  ],
+  "fits_30_40min": "yes",
+  "needs_sled_or_wallball": false,
+  "category": "conditioning court",
+  "adaptation_robin": "Parfait finisher après force (20 min).",
+  "extraction": "page web (résumé)",
+  "notes": null
+ }
+]

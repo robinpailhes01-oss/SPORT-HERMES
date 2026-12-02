@@ -5,7 +5,8 @@ import { Card, CardHeader } from "./ui/card";
 import { Button } from "./ui/button";
 import { Badge } from "./ui/badge";
 import { TickRow } from "./TickRow";
-import { allWeeks, blockFor, sessionMark, weekFor, weekProgress } from "@/lib/plan";
+import { allWeeks, blockFor, sessionMark, weekFor, weekProgress, weekStatus } from "@/lib/plan";
+import { recoveryZone } from "@/lib/metrics";
 import { dayOrdinal, formatBench, formatDayMonth, formatDayShort, formatWeekdayShort } from "@/lib/format";
 import { color, duration, ease } from "@/lib/tokens";
 import type { PlanSession, PlanWeek, SessionType } from "@/types/plan";
@@ -79,9 +80,11 @@ export function WeekPlan() {
 }
 
 function WeekHeader({ week, total, blockName, demo }: { week: PlanWeek; total: number; blockName?: string; demo: boolean }) {
-  const { tracking, model, plan } = useDashboard();
+  const { tracking, model, plan, actions } = useDashboard();
   const reduce = useReducedMotion();
   const { done } = weekProgress(week, tracking, model.today);
+  const status = weekStatus(week, tracking);
+  const validatedOn = tracking.validatedWeeks?.[week.id];
   const target = plan?.targets.sessionsPerWeek ?? week.sessions.length;
   const reached = done >= target;
   return (
@@ -94,6 +97,15 @@ function WeekHeader({ week, total, blockName, demo }: { week: PlanWeek; total: n
               <span className="text-muted"> / {total}</span>
             </h2>
             {demo ? <Badge>Plan démo</Badge> : null}
+            {status === "draft" ? <Badge>Trame</Badge> : null}
+            {status === "proposed" ? (
+              <Badge className="border-dashed" style={{ color: color.recMid, borderColor: "rgba(245,197,66,0.35)" }}>
+                À valider
+              </Badge>
+            ) : null}
+            {status === "validated" && week.status === "proposed" ? (
+              <Badge style={{ color: color.recHigh }}>Validée</Badge>
+            ) : null}
           </div>
           <p className="mono mt-1 truncate text-[11px] text-muted">
             {blockName ? `${blockName} · ` : ""}
@@ -107,6 +119,21 @@ function WeekHeader({ week, total, blockName, demo }: { week: PlanWeek; total: n
           <span className="display-num text-[18px] text-muted">/{target}</span>
         </p>
       </div>
+      {week.focus ? <p className="mt-3 text-[13px] leading-5 text-muted">{week.focus}</p> : null}
+      {status === "proposed" ? (
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-[12px] border border-dashed border-white/15 px-3 py-2.5">
+          <p className="text-[13px] text-text">Semaine proposée : relis les séances, puis valide.</p>
+          <Button size="sm" onClick={() => actions.validateWeek(week.id, model.today)}>
+            Valider la semaine
+          </Button>
+        </div>
+      ) : status === "draft" ? (
+        <p className="mono mt-2 text-[11px] text-faint">trame : les séances seront détaillées avant le début de la semaine</p>
+      ) : validatedOn && week.status === "proposed" ? (
+        <button type="button" onClick={() => actions.validateWeek(week.id, null)} className="mono mt-2 min-h-11 text-[11px] text-faint hover:text-muted">
+          validée le {formatDayShort(validatedOn)} · annuler
+        </button>
+      ) : null}
       {/* jauge segmentée : un segment par séance visée */}
       <div className="mt-3 flex gap-1" aria-hidden>
         {Array.from({ length: Math.max(target, week.sessions.length) }, (_, i) => (
@@ -129,7 +156,10 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
   const { tracking, actions, selected, model } = useDashboard();
   const mark = sessionMark(session, tracking, model.today);
   const [editing, setEditing] = useState(false);
+  const [open, setOpen] = useState(false);
   const reduce = useReducedMotion();
+  const red = recoveryZone(model.byDay.get(selected)?.recovery) === "low";
+  const hasDetail = !!(session.blocks?.length || session.lowEnergy);
 
   return (
     <li className="border-b border-hairline last:border-b-0">
@@ -143,7 +173,10 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
           mark.done && mark.doneOn ? (
             <span>fait {formatWeekdayShort(mark.doneOn)} {mark.doneOn.slice(8)}</span>
           ) : (
-            <span className="text-faint">{TYPE_LABEL[session.type]}</span>
+            <span className="text-faint">
+              {TYPE_LABEL[session.type]}
+              {session.durationMin ? ` · ${session.durationMin} min` : ""}
+            </span>
           )
         }
       >
@@ -155,7 +188,52 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
             {mark.note}
           </span>
         ) : null}
+        {red && session.lowEnergy && !mark.done ? (
+          <span className="mt-1.5 block text-[12px] leading-5" style={{ color: color.recLow }}>
+            Jour rouge : {session.lowEnergy}
+          </span>
+        ) : null}
       </TickRow>
+      {hasDetail ? (
+        <div className="pb-2 pl-[50px] pr-2">
+          <button
+            type="button"
+            onClick={() => setOpen((o) => !o)}
+            aria-expanded={open}
+            className="mono -ml-1 inline-flex min-h-11 items-center gap-1.5 rounded-[8px] px-1 text-[11px] text-muted hover:text-text"
+          >
+            {open ? "masquer la séance" : "voir la séance"}
+            <span aria-hidden className={cn("transition-transform duration-200", open && "rotate-180")}>↓</span>
+          </button>
+          <AnimatePresence initial={false}>
+            {open ? (
+              <motion.div
+                initial={reduce ? false : { height: 0, opacity: 0 }}
+                animate={{ height: "auto", opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: reduce ? 0 : duration.base, ease: ease.out }}
+                className="overflow-hidden"
+              >
+                <ol className="space-y-2.5 pb-1">
+                  {session.blocks?.map((b) => (
+                    <li key={b.label} className="grid grid-cols-[1fr_auto] gap-x-3 gap-y-0.5">
+                      <span className="text-[12px] font-medium text-text">{b.label}</span>
+                      <span className="mono text-[11px] text-muted">{b.minutes} min</span>
+                      <span className="col-span-2 text-[13px] leading-5 text-muted">{b.content}</span>
+                    </li>
+                  ))}
+                  {session.lowEnergy ? (
+                    <li className="border-t border-hairline pt-2 text-[12px] leading-5 text-muted">
+                      <span style={{ color: color.recLow }}>Jour rouge</span> · {session.lowEnergy}
+                    </li>
+                  ) : null}
+                  {session.source ? <li className="mono text-[10px] leading-4 text-faint">source : {session.source}</li> : null}
+                </ol>
+              </motion.div>
+            ) : null}
+          </AnimatePresence>
+        </div>
+      ) : null}
       <AnimatePresence initial={false}>
         {editing ? (
           <motion.div

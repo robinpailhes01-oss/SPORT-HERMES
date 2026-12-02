@@ -4,7 +4,7 @@
 //   public/data/demo/entraînements.csv
 //   public/data/demo/journal_entries.csv
 //   public/data/demo/tracking.json   (pesées + checklist du soir saisies dans l'app)
-//   public/data/plan.json            (plan 90 jours — exemple, écrit plus tard par le coach IA)
+//   public/data/demo/plan.json       (plan 90 jours d'exemple — le vrai plan est public/data/plan.json)
 //
 // Tout est fictif mais causal : la charge de la veille, le sommeil, l'alcool, etc. font bouger
 // la récup ; les séances cochées du plan correspondent aux entraînements WHOOP ; la pesée suit
@@ -420,7 +420,7 @@ writeFileSync(resolve(DEMO_DIR, "entraînements.csv"), "﻿" + csv(WORKOUT_COLS,
 writeFileSync(resolve(DEMO_DIR, "journal_entries.csv"), "﻿" + csv(JOURNAL_COLS, rev(journal)));
 writeFileSync(resolve(DEMO_DIR, "tracking.json"), JSON.stringify({ demo: true, syncedAt: `${END} ${SYNC}`, ...tracking }, null, 2) + "\n");
 writeFileSync(resolve(DEMO_DIR, "meta.json"), JSON.stringify({ demo: true, exportedAt: `${END} ${SYNC}` }, null, 2) + "\n");
-writeFileSync(resolve(ROOT, "public/data/plan.json"), JSON.stringify(plan, null, 2) + "\n");
+writeFileSync(resolve(DEMO_DIR, "plan.json"), JSON.stringify(plan, null, 2) + "\n");
 
 const recs = cycles.map((c) => c["Score de récupération %"]);
 const alc = journal.filter((j) => j["Texte de la question"] === QUESTIONS[0].q);

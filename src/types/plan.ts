@@ -20,6 +20,20 @@ export interface PlanSession {
   /** date de réalisation */
   doneOn: DayKey | null;
   note?: string | null;
+  /** durée prévue (min) */
+  durationMin?: number | null;
+  /** déroulé : A haltéro/force, B hypertrophie, C cardio… */
+  blocks?: SessionBlock[] | null;
+  /** version jour rouge (récup basse) */
+  lowEnergy?: string | null;
+  /** d'où vient la séance (coach, compte, post) */
+  source?: string | null;
+}
+
+export interface SessionBlock {
+  label: string;
+  minutes: number;
+  content: string;
 }
 
 export type BenchmarkUnit = "kg" | "reps" | "s";
@@ -51,6 +65,10 @@ export interface PlanWeek {
   index: number;
   start: DayKey;
   end: DayKey;
+  /** draft = trame à détailler · proposed = à valider par Robin · validated = validée */
+  status?: "draft" | "proposed" | "validated";
+  /** consigne de la semaine (intensité, focus) */
+  focus?: string | null;
   sessions: PlanSession[];
   tests: PlanTest[];
 }
@@ -101,4 +119,6 @@ export interface Tracking {
   evening: Record<DayKey, EveningChecks>;
   /** kg, une pesée par jour */
   weights: Record<DayKey, number>;
+  /** semaines validées dans l'app (id de semaine → date de validation) */
+  validatedWeeks?: Record<string, DayKey>;
 }
