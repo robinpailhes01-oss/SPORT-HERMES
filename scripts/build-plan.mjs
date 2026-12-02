@@ -95,6 +95,29 @@ const WEEK1 = [
   },
 ];
 
+// ─── Semaine 0 (avant le plan) : séances ajoutées au jour le jour ───
+const WEEK0 = {
+  start: "2026-12-01",
+  end: "2026-12-06",
+  focus: "Avant le plan : séances au feeling, selon la récup du jour. Le plan commence lundi 7.",
+  sessions: [
+    {
+      key: "jambes-0212",
+      title: "Jambes — Front squat & unilatéral",
+      type: "force",
+      durationMin: 35,
+      detail: "Front squat 5×4 · fentes + hip thrust + leg curl · EMOM rameur/swings",
+      blocks: [
+        { label: "A · Force", minutes: 13, content: "Front squat : montée, puis 5×4 @ 57,5–60 kg (2–3 reps en réserve, récup 63 % : on ne va pas au max), repos 2 min" },
+        { label: "B · Hypertrophie", minutes: 12, content: "3 tours : fentes marchées haltères 2×16 kg, 10/jambe + hip thrust barre 10 @ 60 kg + leg curl machine 12" },
+        { label: "C · Cardio", minutes: 10, content: "EMOM 10 à RPE 7 : minutes impaires 12 cal rameur, minutes paires 15 kettlebell swings 24 kg" },
+      ],
+      lowEnergy: "Front squat 3×5 @ 45 kg + fentes 2 tours + 12 min d'Echo Bike facile",
+      source: "Front squat 5×3 : CrossFit.com 17/11/2026 · rameur + fentes : CrossFit.com 28/11/2026, adaptés",
+    },
+  ],
+};
+
 // ─── Trame des semaines suivantes (détaillées la veille) ───
 const DRAFT = [
   { key: "bas", title: "Bas du corps — Squat", type: "force" },
@@ -147,6 +170,11 @@ const BLOCKS = [
 ];
 
 const weeks = [];
+const toSession = (w, s) => ({
+  id: `w${w}-${s.key}`, title: s.title, type: s.type, detail: s.detail, durationMin: s.durationMin ?? 35,
+  blocks: s.blocks ?? null, lowEnergy: s.lowEnergy ?? null, source: s.source ?? null, done: false, doneOn: null, note: null,
+});
+const week0 = { id: "w0", index: 0, start: WEEK0.start, end: WEEK0.end, status: "validated", focus: WEEK0.focus, sessions: WEEK0.sessions.map((s) => toSession(0, s)), tests: [] };
 for (let w = 1; w <= 13; w++) {
   const start = add(START, (w - 1) * 7);
   const end = w === 13 ? add(START, DAYS - 1) : add(start, 6);
@@ -186,7 +214,8 @@ const plan = {
   targets: {
     sessionsPerWeek: 5,
     sleepMinutes: 450,
-    bedtime: "23:45",
+    bedtime: "03:00", // travail 13h–18h puis 22h–2/3h
+    trainingWindow: "18:15–19:45 (entre les deux services)",
     weight: { startKg: 65, gainPerWeekKg: [0.15, 0.3] },
   },
   benchmarks: BENCHMARKS,
@@ -196,7 +225,8 @@ const plan = {
     goal: b.goal,
     start: weeks[b.weeks[0] - 1].start,
     end: weeks[b.weeks[1] - 1].end,
-    weeks: weeks.slice(b.weeks[0] - 1, b.weeks[1]),
+    // la semaine 0 est rattachée au premier bloc (sans changer ses dates)
+    weeks: [...(b.id === "b1" ? [week0] : []), ...weeks.slice(b.weeks[0] - 1, b.weeks[1])],
   })),
 };
 

@@ -15,7 +15,8 @@
   "targets": {
     "sessionsPerWeek": 5,
     "sleepMinutes": 450,
-    "bedtime": "23:45",
+    "bedtime": "03:00",
+    "trainingWindow": "18:15–19:45 (entre les deux services)",
     "weight": {
       "startKg": 65,
       "gainPerWeekKg": [
@@ -90,6 +91,46 @@
       "start": "2026-12-07",
       "end": "2027-01-03",
       "weeks": [
+        {
+          "id": "w0",
+          "index": 0,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "status": "validated",
+          "focus": "Avant le plan : séances au feeling, selon la récup du jour. Le plan commence lundi 7.",
+          "sessions": [
+            {
+              "id": "w0-jambes-0212",
+              "title": "Jambes — Front squat & unilatéral",
+              "type": "force",
+              "detail": "Front squat 5×4 · fentes + hip thrust + leg curl · EMOM rameur/swings",
+              "durationMin": 35,
+              "blocks": [
+                {
+                  "label": "A · Force",
+                  "minutes": 13,
+                  "content": "Front squat : montée, puis 5×4 @ 57,5–60 kg (2–3 reps en réserve, récup 63 % : on ne va pas au max), repos 2 min"
+                },
+                {
+                  "label": "B · Hypertrophie",
+                  "minutes": 12,
+                  "content": "3 tours : fentes marchées haltères 2×16 kg, 10/jambe + hip thrust barre 10 @ 60 kg + leg curl machine 12"
+                },
+                {
+                  "label": "C · Cardio",
+                  "minutes": 10,
+                  "content": "EMOM 10 à RPE 7 : minutes impaires 12 cal rameur, minutes paires 15 kettlebell swings 24 kg"
+                }
+              ],
+              "lowEnergy": "Front squat 3×5 @ 45 kg + fentes 2 tours + 12 min d'Echo Bike facile",
+              "source": "Front squat 5×3 : CrossFit.com 17/11/2026 · rameur + fentes : CrossFit.com 28/11/2026, adaptés",
+              "done": false,
+              "doneOn": null,
+              "note": null
+            }
+          ],
+          "tests": []
+        },
         {
           "id": "w1",
           "index": 1,

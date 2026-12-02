@@ -97,6 +97,8 @@ export interface Plan {
     sleepMinutes: number;
     /** "HH:MM" */
     bedtime: string;
+    /** créneau d'entraînement habituel, informatif */
+    trainingWindow?: string | null;
     weight?: { startKg?: number | null; gainPerWeekKg: [number, number] } | null;
   };
   benchmarks: Benchmark[];

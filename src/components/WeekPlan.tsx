@@ -53,7 +53,7 @@ export function WeekPlan() {
 
   return (
     <Card aria-labelledby="week-plan-title" className="h-full">
-      <WeekHeader week={week} total={weeks.length} blockName={block?.name} demo={!!plan.demo} />
+      <WeekHeader week={week} total={weeks.filter((w) => w.index > 0).length} blockName={block?.name} demo={!!plan.demo} />
 
       {state === "before" ? (
         <p className="mb-3 rounded-[12px] border border-dashed border-white/10 px-3 py-2.5 text-[13px] text-muted">
@@ -85,7 +85,7 @@ function WeekHeader({ week, total, blockName, demo }: { week: PlanWeek; total: n
   const { done } = weekProgress(week, tracking, model.today);
   const status = weekStatus(week, tracking);
   const validatedOn = tracking.validatedWeeks?.[week.id];
-  const target = plan?.targets.sessionsPerWeek ?? week.sessions.length;
+  const target = week.index === 0 ? week.sessions.length : (plan?.targets.sessionsPerWeek ?? week.sessions.length);
   const reached = done >= target;
   return (
     <header className="mb-4">
@@ -93,8 +93,7 @@ function WeekHeader({ week, total, blockName, demo }: { week: PlanWeek; total: n
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
             <h2 id="week-plan-title" className="text-[13px] font-medium text-text">
-              Semaine {week.index}
-              <span className="text-muted"> / {total}</span>
+              {week.index === 0 ? "Avant le plan" : <>Semaine {week.index}<span className="text-muted"> / {total}</span></>}
             </h2>
             {demo ? <Badge>Plan démo</Badge> : null}
             {status === "draft" ? <Badge>Trame</Badge> : null}
