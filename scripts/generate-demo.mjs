@@ -19,7 +19,7 @@ const DEMO_DIR = resolve(ROOT, "public/data/demo");
 
 // ─── calendrier ───
 const START = "2025-11-12"; // ~14 mois d'historique
-const END = "2027-01-13"; // « aujourd'hui » de la démo : mercredi, semaine 6 du plan
+const END = "2026-12-02"; // « aujourd'hui » de la démo (avant le début du plan)
 const PLAN_START = "2026-12-07"; // lundi
 const PLAN_DAYS = 90;
 const ALTITUDE_FROM = "2026-12-01"; // saison d'hiver à 1 800 m

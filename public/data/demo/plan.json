@@ -97,8 +97,8 @@
               "title": "Force A — Bas du corps",
               "type": "force",
               "detail": "Back squat 5×5 @ 65 kg · SDT roumain 4×8 · Fentes bulgares 3×10",
-              "done": true,
-              "doneOn": "2026-12-08",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -106,8 +106,8 @@
               "title": "Force B — Haut du corps",
               "type": "force",
               "detail": "Développé couché 5×5 @ 50 kg · Rowing barre 4×8 · Dips lestés 3×8",
-              "done": true,
-              "doneOn": "2026-12-09",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -115,8 +115,8 @@
               "title": "Hypertrophie — Full body",
               "type": "hypertrophie",
               "detail": "Clean 6×2 @ 55 kg · Front squat 4×8 · Tractions 4×max · Militaire 3×10",
-              "done": true,
-              "doneOn": "2026-12-11",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -124,8 +124,8 @@
               "title": "Zone 2 — 40 min",
               "type": "zone2",
               "detail": "Course ou ski de rando · FC 130–145 · respiration nasale",
-              "done": true,
-              "doneOn": "2026-12-08",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -133,8 +133,8 @@
               "title": "Zone 2 — 55 min",
               "type": "zone2",
               "detail": "Vélo ou ski de rando · FC 130–145 · allure conversation",
-              "done": true,
-              "doneOn": "2026-12-12",
+              "done": false,
+              "doneOn": null,
               "note": null
             }
           ],
@@ -184,8 +184,8 @@
               "title": "Force A — Bas du corps",
               "type": "force",
               "detail": "Back squat 5×5 @ 65 kg · SDT roumain 4×8 · Fentes bulgares 3×10",
-              "done": true,
-              "doneOn": "2026-12-14",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -193,8 +193,8 @@
               "title": "Force B — Haut du corps",
               "type": "force",
               "detail": "Développé couché 5×5 @ 50 kg · Rowing barre 4×8 · Dips lestés 3×8",
-              "done": true,
-              "doneOn": "2026-12-16",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -202,8 +202,8 @@
               "title": "Hypertrophie — Full body",
               "type": "hypertrophie",
               "detail": "Clean 6×2 @ 55 kg · Front squat 4×8 · Tractions 4×max · Militaire 3×10",
-              "done": true,
-              "doneOn": "2026-12-17",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -211,8 +211,8 @@
               "title": "Zone 2 — 43 min",
               "type": "zone2",
               "detail": "Course ou ski de rando · FC 130–145 · respiration nasale",
-              "done": true,
-              "doneOn": "2026-12-15",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -220,8 +220,8 @@
               "title": "Zone 2 — 58 min",
               "type": "zone2",
               "detail": "Vélo ou ski de rando · FC 130–145 · allure conversation",
-              "done": true,
-              "doneOn": "2026-12-19",
+              "done": false,
+              "doneOn": null,
               "note": null
             }
           ],
@@ -238,8 +238,8 @@
               "title": "Force A — Bas du corps",
               "type": "force",
               "detail": "Back squat 5×5 @ 67.5 kg · SDT roumain 4×8 · Fentes bulgares 3×10",
-              "done": true,
-              "doneOn": "2026-12-21",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -247,8 +247,8 @@
               "title": "Force B — Haut du corps",
               "type": "force",
               "detail": "Développé couché 5×5 @ 52.5 kg · Rowing barre 4×8 · Dips lestés 3×8",
-              "done": true,
-              "doneOn": "2026-12-23",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -256,8 +256,8 @@
               "title": "Hypertrophie — Full body",
               "type": "hypertrophie",
               "detail": "Clean 6×2 @ 55 kg · Front squat 4×8 · Tractions 4×max · Militaire 3×10",
-              "done": true,
-              "doneOn": "2026-12-25",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -265,8 +265,8 @@
               "title": "Zone 2 — 46 min",
               "type": "zone2",
               "detail": "Course ou ski de rando · FC 130–145 · respiration nasale",
-              "done": true,
-              "doneOn": "2026-12-22",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -309,8 +309,8 @@
               "title": "Force A — Bas du corps",
               "type": "force",
               "detail": "Back squat 5×5 @ 67.5 kg · SDT roumain 4×8 · Fentes bulgares 3×10",
-              "done": true,
-              "doneOn": "2026-12-28",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -318,8 +318,8 @@
               "title": "Force B — Haut du corps",
               "type": "force",
               "detail": "Développé couché 5×5 @ 52.5 kg · Rowing barre 4×8 · Dips lestés 3×8",
-              "done": true,
-              "doneOn": "2026-12-30",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -327,8 +327,8 @@
               "title": "Hypertrophie — Full body",
               "type": "hypertrophie",
               "detail": "Clean 6×2 @ 57.5 kg · Front squat 4×8 · Tractions 4×max · Militaire 3×10",
-              "done": true,
-              "doneOn": "2027-01-01",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -336,8 +336,8 @@
               "title": "Zone 2 — 49 min",
               "type": "zone2",
               "detail": "Course ou ski de rando · FC 130–145 · respiration nasale",
-              "done": true,
-              "doneOn": "2026-12-29",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -345,8 +345,8 @@
               "title": "Zone 2 — 64 min",
               "type": "zone2",
               "detail": "Vélo ou ski de rando · FC 130–145 · allure conversation",
-              "done": true,
-              "doneOn": "2027-01-01",
+              "done": false,
+              "doneOn": null,
               "note": null
             }
           ],
@@ -372,8 +372,8 @@
               "title": "Force A — Bas du corps",
               "type": "force",
               "detail": "Back squat 5×5 @ 70 kg · SDT roumain 4×8 · Fentes bulgares 3×10",
-              "done": true,
-              "doneOn": "2027-01-04",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -381,8 +381,8 @@
               "title": "Force B — Haut du corps",
               "type": "force",
               "detail": "Développé couché 5×5 @ 55 kg · Rowing barre 4×8 · Dips lestés 3×8",
-              "done": true,
-              "doneOn": "2027-01-06",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -399,8 +399,8 @@
               "title": "Zone 2 — 52 min",
               "type": "zone2",
               "detail": "Course ou ski de rando · FC 130–145 · respiration nasale",
-              "done": true,
-              "doneOn": "2027-01-06",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -408,8 +408,8 @@
               "title": "Zone 2 — 67 min",
               "type": "zone2",
               "detail": "Vélo ou ski de rando · FC 130–145 · allure conversation",
-              "done": true,
-              "doneOn": "2027-01-09",
+              "done": false,
+              "doneOn": null,
               "note": null
             }
           ],
@@ -459,8 +459,8 @@
               "title": "Force A — Bas du corps",
               "type": "force",
               "detail": "Back squat 5×5 @ 70 kg · SDT roumain 4×8 · Fentes bulgares 3×10",
-              "done": true,
-              "doneOn": "2027-01-11",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
@@ -486,8 +486,8 @@
               "title": "Zone 2 — 55 min",
               "type": "zone2",
               "detail": "Course ou ski de rando · FC 130–145 · respiration nasale",
-              "done": true,
-              "doneOn": "2027-01-12",
+              "done": false,
+              "doneOn": null,
               "note": null
             },
             {
