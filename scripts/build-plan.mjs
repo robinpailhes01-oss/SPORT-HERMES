@@ -106,10 +106,10 @@ const WEEK0 = {
       title: "Jambes — Front squat & unilatéral",
       type: "force",
       durationMin: 35,
-      detail: "Front squat 5×4 · fentes + leg extension + mollets · EMOM rameur/swings",
+      detail: "Front squat 5×4 · fentes + goblet squat + mollets (haltères) · EMOM rameur/swings",
       blocks: [
         { label: "A · Force", minutes: 13, content: "Front squat : montée, puis 5×4 @ 57,5–60 kg (2–3 reps en réserve, récup 63 % : on ne va pas au max), repos 2 min" },
-        { label: "B · Hypertrophie", minutes: 12, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · fentes marchées haltères 2×16 kg, 10/jambe + leg extension machine 12 (dernière rep dure, pas à l'échec) + mollets debout 15" },
+        { label: "B · Hypertrophie", minutes: 12, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · tout avec les mêmes haltères, au même endroit : fentes marchées 2×16 kg, 10/jambe + goblet squat 12 avec un haltère (talons sur un disque si possible) + mollets debout 15 haltères en main" },
         { label: "C · Cardio", minutes: 10, content: "EMOM 10 à RPE 7 : minutes impaires 12 cal rameur, minutes paires 15 kettlebell swings 24 kg" },
       ],
       lowEnergy: "Front squat 3×5 @ 45 kg + fentes 2 tours + 12 min d'Echo Bike facile",
