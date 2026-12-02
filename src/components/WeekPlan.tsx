@@ -6,7 +6,8 @@ import { Button } from "./ui/button";
 import { Badge } from "./ui/badge";
 import { TickRow } from "./TickRow";
 import { allWeeks, blockFor, sessionMark, weekFor, weekProgress, weekStatus } from "@/lib/plan";
-import { recoveryZone } from "@/lib/metrics";
+import { recoveryZone, sessionReview } from "@/lib/metrics";
+import { formatDuration, formatNumber } from "@/lib/format";
 import { dayOrdinal, formatBench, formatDayMonth, formatDayShort, formatWeekdayShort } from "@/lib/format";
 import { color, duration, ease } from "@/lib/tokens";
 import type { PlanSession, PlanWeek, SessionType } from "@/types/plan";
@@ -193,6 +194,7 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
           </span>
         ) : null}
       </TickRow>
+      {mark.done && mark.doneOn ? <Review doneOn={mark.doneOn} plannedMin={session.durationMin ?? 35} /> : null}
       {hasDetail ? (
         <div className="pb-2 pl-[50px] pr-2">
           <button
@@ -331,6 +333,35 @@ export function EmptyNote({ title, children }: { title: string; children: React.
     <div className="rounded-[12px] border border-dashed border-white/[0.1] px-4 py-4">
       <p className="text-[13px] text-text">{title}</p>
       <p className="mt-1 text-[12px] leading-5 text-muted">{children}</p>
+    </div>
+  );
+}
+
+/** Bilan d'une séance cochée : mesure WHOOP du jour + effet sur la récup du lendemain. */
+function Review({ doneOn, plannedMin }: { doneOn: string; plannedMin: number }) {
+  const { model, plan } = useDashboard();
+  const r = sessionReview(model, doneOn, plannedMin, plan?.targets.sleepMinutes ?? 450);
+  const tone = { good: color.recHigh, mid: color.recMid, bad: color.recLow, pending: color.muted }[r.tone];
+  const w = r.workout;
+  return (
+    <div className="mb-2 ml-[50px] mr-2 rounded-[12px] border border-line bg-white/[0.02] px-3 py-2.5">
+      <p className="label flex items-center gap-2">
+        <span aria-hidden className="size-1.5 rounded-full" style={{ backgroundColor: tone }} />
+        Bilan WHOOP
+      </p>
+      {w ? (
+        <p className="mono mt-1.5 text-[11px] leading-5 text-muted">
+          {w.activity} · {formatDuration(w.durationMin)}
+          {w.strain != null ? <span style={{ color: color.strain }}> · strain {formatNumber(w.strain, 1)}</span> : null}
+          {w.avgHr != null ? ` · FC ${w.avgHr}/${w.maxHr ?? "—"}` : ""}
+        </p>
+      ) : null}
+      <ul className="mt-1.5 space-y-1">
+        {r.lines.map((l) => (
+          <li key={l} className="text-[13px] leading-5 text-text/85">{l}</li>
+        ))}
+      </ul>
+      {r.next ? <p className="mt-1.5 text-[13px] leading-5" style={{ color: tone }}>→ {r.next}</p> : null}
     </div>
   );
 }

@@ -340,3 +340,76 @@ export function milestones(model: Model, plan: Plan | null, tracking: Tracking, 
       return true;
     });
 }
+
+// ─── Bilan d'une séance cochée : ce que WHOOP a mesuré + l'effet le lendemain ───
+export interface SessionReview {
+  /** entraînement WHOOP retrouvé ce jour-là (le plus proche de la durée prévue) */
+  workout: Workout | null;
+  tone: "good" | "mid" | "bad" | "pending";
+  /** phrases prêtes à afficher */
+  lines: string[];
+  /** conseil pour la suite */
+  next: string | null;
+}
+
+export function sessionReview(model: Model, doneOn: DayKey, plannedMin: number, sleepTarget: number): SessionReview {
+  const ws = model.workoutsByDay.get(doneOn) ?? [];
+  const workout =
+    [...ws].filter((w) => !/marche/i.test(w.activity)).sort((a, b) => Math.abs((a.durationMin ?? 0) - plannedMin) - Math.abs((b.durationMin ?? 0) - plannedMin))[0] ?? null;
+  const lines: string[] = [];
+  if (!workout) {
+    const known = doneOn <= model.today;
+    return {
+      workout: null,
+      tone: "pending",
+      lines: [known ? "Aucun entraînement WHOOP trouvé ce jour-là (bracelet non porté ou séance non détectée)." : "Données WHOOP pas encore importées pour ce jour."],
+      next: null,
+    };
+  }
+  const dur = workout.durationMin ?? 0;
+  if (dur > plannedMin + 10) lines.push(`Séance plus longue que prévu : ${Math.round(dur)} min pour ${plannedMin} prévues.`);
+  else if (dur && dur < plannedMin - 10) lines.push(`Séance plus courte que prévu : ${Math.round(dur)} min pour ${plannedMin} prévues.`);
+
+  const nextDay = model.byDay.get(addDays(doneOn, 1));
+  if (!nextDay || nextDay.recovery == null) {
+    lines.push("L'impact sur ta récup se lira demain matin, au prochain import WHOOP.");
+    return { workout, tone: "pending", lines, next: null };
+  }
+  const rec = nextDay.recovery;
+  const base = baseline30(model, nextDay.date, "recovery");
+  const hrvR = signalReading(model, nextDay.date, "hrv");
+  const sleep = nextDay.asleepMin;
+  const shortNight = sleep != null && sleep < 420;
+  const alcohol = model.journal.some((j) => j.date === nextDay.date && j.yes && /alcool/i.test(j.question));
+  const vsBase = base != null ? ` (ta moyenne 30 j : ${Math.round(base)} %)` : "";
+  let tone: SessionReview["tone"];
+  let next: string;
+  if (rec >= 67) {
+    tone = "good";
+    lines.push(`Bien encaissée : récup à ${rec} % le lendemain${vsBase}.`);
+    next = "Tu peux monter légèrement la charge ou ajouter une série la prochaine fois.";
+  } else if (rec >= 34) {
+    tone = "mid";
+    lines.push(`Encaissée correctement : récup à ${rec} % le lendemain${vsBase}.`);
+    next = "Même charge la prochaine fois, on valide avant de monter.";
+  } else {
+    tone = "bad";
+    lines.push(`Lendemain difficile : récup à ${rec} %${vsBase}.`);
+    next = "Prochaine séance lourde : garde la charge et enlève une série.";
+  }
+  // la séance est-elle la vraie cause ? on regarde les autres suspects
+  if (rec < 67) {
+    if (alcohol) {
+      lines.push("Alcool noté ce soir-là : c'est ton levier n°1, la séance n'est probablement pas la cause principale.");
+      next = "Ne change pas la séance : c'est la soirée qui a coûté, pas l'entraînement.";
+    } else if (shortNight) {
+      lines.push(`Nuit courte (${Math.floor(sleep! / 60)} h ${String(Math.round(sleep! % 60)).padStart(2, "0")}) : sous 7 h, ta récup chute quelle que soit la séance.`);
+      next = "Ne change pas la séance : rattrape le sommeil d'abord.";
+    } else if ((workout.strain ?? 0) >= 14) {
+      lines.push(`Effort élevé (strain ${String(workout.strain).replace(".", ",")}) avec une nuit correcte : c'est bien la séance qui a pesé.`);
+    }
+  }
+  if (hrvR && hrvR.tone === "bad") lines.push("Variabilité cardiaque sous ta normale le lendemain : ton corps récupérait encore.");
+  void sleepTarget;
+  return { workout, tone, lines, next };
+}
