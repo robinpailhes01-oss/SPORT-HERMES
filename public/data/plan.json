@@ -103,7 +103,7 @@
               "id": "w0-jambes-0212",
               "title": "Jambes — Front squat & unilatéral",
               "type": "force",
-              "detail": "Front squat 5×4 · fentes + hip thrust + leg curl · EMOM rameur/swings",
+              "detail": "Front squat 5×4 · fentes + SDT roumain + mollets · EMOM rameur/swings",
               "durationMin": 35,
               "blocks": [
                 {
@@ -114,7 +114,7 @@
                 {
                   "label": "B · Hypertrophie",
                   "minutes": 12,
-                  "content": "3 tours : fentes marchées haltères 2×16 kg, 10/jambe + hip thrust barre 10 @ 60 kg + leg curl machine 12"
+                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · fentes marchées haltères 2×16 kg, 10/jambe + SDT roumain haltères 10 (2×22,5 kg) + mollets debout 15"
                 },
                 {
                   "label": "C · Cardio",
@@ -154,7 +154,7 @@
                 {
                   "label": "B · Hypertrophie",
                   "minutes": 12,
-                  "content": "3 tours : fentes bulgares 10/jambe (2×12 kg) + SDT roumain 10 @ 50 kg + mollets debout 15"
+                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · fentes bulgares 10/jambe (2×12 kg) + SDT roumain 10 @ 50 kg + mollets debout 15"
                 },
                 {
                   "label": "C · Cardio",
@@ -183,7 +183,7 @@
                 {
                   "label": "B · Hypertrophie",
                   "minutes": 13,
-                  "content": "3 tours : tractions strictes (max −2) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15"
+                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · tractions strictes (max −2) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15"
                 },
                 {
                   "label": "C · Cardio",
@@ -212,7 +212,7 @@
                 {
                   "label": "B · Hypertrophie",
                   "minutes": 12,
-                  "content": "3 tours : front squat 8 @ 50 kg + curl haltères 12 + extensions triceps 12"
+                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · front squat 8 @ 50 kg + curl haltères 12 + extensions triceps 12"
                 },
                 {
                   "label": "C · Cardio",
@@ -265,7 +265,7 @@
                 {
                   "label": "B · Hypertrophie",
                   "minutes": 12,
-                  "content": "3 tours : dips 8–10 + curl marteau 12 + oiseau haltères 15"
+                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · dips 8–10 + curl marteau 12 + oiseau haltères 15"
                 },
                 {
                   "label": "C · Hyrox léger",

@@ -163,6 +163,21 @@ export interface Lever {
 
 const LEVER_LABELS: [RegExp, string][] = [
   [/alcool|alcohol/i, "Alcool"],
+  [/cr[ée]atine/i, "Créatine"],
+  [/sauna/i, "Sauna"],
+  [/stress/i, "Stress"],
+  [/multivitamin/i, "Multivitamines"],
+  [/mang[ée] peu de temps avant/i, "Manger juste avant de dormir"],
+  [/gratitude/i, "Gratitude"],
+  [/journal de vos pens/i, "Journal de pensées"],
+  [/motiv/i, "Motivation"],
+  [/m[ée]dit/i, "Méditation"],
+  [/rapports sexuels/i, "Rapports sexuels"],
+  [/lunettes|lumi[èe]re bleue/i, "Lunettes anti-lumière bleue"],
+  [/respiration/i, "Exercices de respiration"],
+  [/jour de repos/i, "Jour de repos"],
+  [/bruyant/i, "Environnement bruyant"],
+  [/lisez au lit|lecture|read/i, "Lecture au lit"],
   [/hydrat/i, "Bonne hydratation"],
   [/magn[ée]sium/i, "Magnésium"],
   [/prot[ée]ine|protein/i, "Assez de protéines"],
@@ -170,7 +185,8 @@ const LEVER_LABELS: [RegExp, string][] = [
   [/[ée]cran|screen/i, "Écran au lit"],
   [/lu |lecture|read/i, "Lecture avant de dormir"],
 ];
-const leverLabel = (q: string) => LEVER_LABELS.find(([re]) => re.test(q))?.[1] ?? q.replace(/^avez-vous |^vous êtes-vous /i, "").replace(/ \?$/, "");
+const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const leverLabel = (q: string) => LEVER_LABELS.find(([re]) => re.test(q))?.[1] ?? capitalize(q.replace(/^(avez-vous|vous êtes-vous|vous avez|vous|tu as) /i, "").replace(/ \?$/, ""));
 
 export const LEVER_MIN_DAYS = 8;
 

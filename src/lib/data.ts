@@ -59,23 +59,23 @@ const F = {
   hrv: { names: ["Variabilité de la fréquence cardiaque (ms)", "VFC (ms)", "Heart rate variability (ms)"], match: /variabilite|hrv|vfc/ },
   strain: { names: ["Effort du jour", "Day Strain"], match: /effort du jour|day strain/ },
   resp: { names: ["Fréquence respiratoire (rpm)", "Respiratory rate (rpm)"], match: /respiratoire|respiratory/ },
-  sleepPerf: { names: ["Performance du sommeil %", "Sleep performance %"], match: /performance du sommeil|sleep performance/ },
+  sleepPerf: { names: ["Performance Sommeil %", "Performance du sommeil %", "Sleep performance %"], match: /performance (du )?sommeil|sleep performance/ },
   asleep: { names: ["Durée de sommeil (min)", "Asleep duration (min)"], match: /^(duree (de |du )?sommeil|asleep duration)/, not: /leger|profond|paradoxal|rem|light|deep/ },
-  need: { names: ["Besoin de sommeil (min)", "Sleep need (min)"], match: /besoin de sommeil|sleep need/ },
+  need: { names: ["Besoins en sommeil (min)", "Besoin de sommeil (min)", "Sleep need (min)"], match: /besoins? (de|en) sommeil|sleep need/ },
   debt: { names: ["Dette de sommeil (min)", "Sleep debt (min)"], match: /dette|sleep debt/ },
   consistency: { names: ["Régularité du sommeil %", "Sleep consistency %"], match: /regularite|consistency/ },
-  onset: { names: ["Heure d'endormissement", "Sleep onset"], match: /endormissement|sleep onset/ },
-  wake: { names: ["Heure de réveil", "Wake onset"], match: /reveil|wake onset/ },
+  onset: { names: ["Premiers signes de sommeil", "Heure d'endormissement", "Sleep onset"], match: /signes de sommeil|endormissement|sleep onset/ },
+  wake: { names: ["Premiers signes de réveil", "Heure de réveil", "Wake onset"], match: /signes de reveil|heure de reveil|wake onset/ },
   nap: { names: ["Sieste", "Nap"], match: /sieste|^nap$/ },
   wStart: { names: ["Heure de début de l'entraînement", "Workout start time"], match: /debut de l'entrainement|workout start/ },
   duration: { names: ["Durée (min)", "Duration (min)"], match: /^(duree|duration) \(min\)$/ },
   activity: { names: ["Nom de l'activité", "Activity name"], match: /nom de l'activite|activity name/ },
-  aStrain: { names: ["Effort de l'activité", "Activity Strain"], match: /effort de l'activite|activity strain/ },
+  aStrain: { names: ["Effort activité", "Effort de l'activité", "Activity Strain"], match: /effort (de l')?activite|activity strain/ },
   avgHr: { names: ["FC moyenne (bpm)", "Average HR (bpm)"], match: /fc moyenne|average hr|cardiaque moyenne/ },
   maxHr: { names: ["FC max (bpm)", "Max HR (bpm)"], match: /fc max|max hr|cardiaque max/ },
-  calories: { names: ["Énergie dépensée (cal)", "Energy burned (cal)"], match: /energie depensee|energy burned/ },
+  calories: { names: ["Dépense énergétique (cal.)", "Énergie dépensée (cal)", "Energy burned (cal)"], match: /depense energetique|energie depensee|energy burned/ },
   question: { names: ["Texte de la question", "Question text"], match: /question/ },
-  answer: { names: ["Réponse oui", "Answered yes"], match: /reponse|answered/ },
+  answer: { names: ["A répondu oui", "Réponse oui", "Answered yes"], match: /repondu|reponse|answered/ },
 } satisfies Record<string, FieldSpec>;
 type FieldKey = keyof typeof F;
 
@@ -229,6 +229,8 @@ function mapAll(files: {
     const jk = joinKey(start);
     if (!date || !jk) continue;
     const s = sleepByCycle.get(jk);
+    // cycle sans aucune mesure (ex. ligne vide en fin d'export) : ignoré
+    if (num(cy.get(r, "recovery")) == null && num(cy.get(r, "strain")) == null && num(cy.get(r, "asleep")) == null && !s) continue;
     // le fichier sommeil fait foi pour les colonnes de sommeil, le fichier cycles sert de repli
     const pick = (cyKey: FieldKey, slKey: FieldKey) => num((s && sl.get(s, slKey)) ?? undefined) ?? num(cy.get(r, cyKey));
     const onsetTs = (s && sl.get(s, "onset")) || cy.get(r, "onset") || start;

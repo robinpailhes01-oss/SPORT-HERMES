@@ -62,7 +62,7 @@ export function WeightCard() {
 
   return (
     <Card aria-labelledby="weight-title" className="flex h-full flex-col">
-      <CardHeader id="weight-title" title="Poids" meta={wm.band ? `cible +${formatNumber(wm.band[0], 1)} à +${formatNumber(wm.band[1], 1)} kg / sem.` : undefined}>
+      <CardHeader id="weight-title" title="Poids" meta={wm.band ? `cible +${formatNumber(wm.band[0], 2)} à +${formatNumber(wm.band[1], 2)} kg / sem.` : undefined}>
         {!entry ? (
           <Button size="sm" onClick={() => setEntry(true)}>
             {todays != null ? `${formatNumber(todays, 1)} kg` : isToday ? "Me peser" : "Ajouter"}

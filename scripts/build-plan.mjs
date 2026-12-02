@@ -32,7 +32,7 @@ const WEEK1 = [
     detail: "Squat 5×5 · fentes + SDT roumain · Echo Bike Z2",
     blocks: [
       { label: "A · Force", minutes: 13, content: "Back squat : montée, puis 5×5 @ 62,5 kg (2–3 reps en réserve), repos 2 min" },
-      { label: "B · Hypertrophie", minutes: 12, content: "3 tours : fentes bulgares 10/jambe (2×12 kg) + SDT roumain 10 @ 50 kg + mollets debout 15" },
+      { label: "B · Hypertrophie", minutes: 12, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · fentes bulgares 10/jambe (2×12 kg) + SDT roumain 10 @ 50 kg + mollets debout 15" },
       { label: "C · Cardio", minutes: 10, content: "Echo Bike 10 min en zone 2 (tu peux parler, FC ~130–145)" },
     ],
     lowEnergy: "Squat 3×5 @ 55 kg + 15 min d'Echo Bike facile",
@@ -46,7 +46,7 @@ const WEEK1 = [
     detail: "Bench 5×5 · tractions + incliné haltères · rameur Z2",
     blocks: [
       { label: "A · Force", minutes: 12, content: "Développé couché : montée, puis 5×5 @ 52,5 kg (2–3 reps en réserve)" },
-      { label: "B · Hypertrophie", minutes: 13, content: "3 tours : tractions strictes (max −2) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15" },
+      { label: "B · Hypertrophie", minutes: 13, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · tractions strictes (max −2) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15" },
       { label: "C · Cardio", minutes: 10, content: "Rameur 10 min en zone 2, cadence 22–24" },
     ],
     lowEnergy: "Bench 3×5 @ 47,5 kg + tractions 3×5 + 10 min de rameur facile",
@@ -60,7 +60,7 @@ const WEEK1 = [
     detail: "E5MOM power clean · front squat + rows · SkiErg Z2",
     blocks: [
       { label: "A · Haltéro", minutes: 15, content: "Toutes les 5 min × 3 : 3 power cleans @ 55–60 kg, puis dans le temps restant 8 rows haltère/bras + 10 pompes" },
-      { label: "B · Hypertrophie", minutes: 12, content: "3 tours : front squat 8 @ 50 kg + curl haltères 12 + extensions triceps 12" },
+      { label: "B · Hypertrophie", minutes: 12, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · front squat 8 @ 50 kg + curl haltères 12 + extensions triceps 12" },
       { label: "C · Cardio", minutes: 8, content: "SkiErg 8 min en zone 2" },
     ],
     lowEnergy: "Power clean technique 5×2 @ 45 kg + 3 tours de rows/pompes, sans le front squat",
@@ -87,7 +87,7 @@ const WEEK1 = [
     detail: "Push press · bras/épaules · EMOM Hyrox léger",
     blocks: [
       { label: "A · Force", minutes: 10, content: "Push press 4×6 @ 40 kg (technique, pas d'échec)" },
-      { label: "B · Hypertrophie", minutes: 12, content: "3 tours : dips 8–10 + curl marteau 12 + oiseau haltères 15" },
+      { label: "B · Hypertrophie", minutes: 12, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · dips 8–10 + curl marteau 12 + oiseau haltères 15" },
       { label: "C · Hyrox léger", minutes: 12, content: "EMOM 12 (RPE 6, on reste frais) : 12 cal rameur / 10 thrusters haltères 2×12,5 kg / 10 fentes kettlebell" },
     ],
     lowEnergy: "Blocs A et B seulement, puis 10 min de vélo facile",
@@ -106,10 +106,10 @@ const WEEK0 = {
       title: "Jambes — Front squat & unilatéral",
       type: "force",
       durationMin: 35,
-      detail: "Front squat 5×4 · fentes + hip thrust + leg curl · EMOM rameur/swings",
+      detail: "Front squat 5×4 · fentes + SDT roumain + mollets · EMOM rameur/swings",
       blocks: [
         { label: "A · Force", minutes: 13, content: "Front squat : montée, puis 5×4 @ 57,5–60 kg (2–3 reps en réserve, récup 63 % : on ne va pas au max), repos 2 min" },
-        { label: "B · Hypertrophie", minutes: 12, content: "3 tours : fentes marchées haltères 2×16 kg, 10/jambe + hip thrust barre 10 @ 60 kg + leg curl machine 12" },
+        { label: "B · Hypertrophie", minutes: 12, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · fentes marchées haltères 2×16 kg, 10/jambe + SDT roumain haltères 10 (2×22,5 kg) + mollets debout 15" },
         { label: "C · Cardio", minutes: 10, content: "EMOM 10 à RPE 7 : minutes impaires 12 cal rameur, minutes paires 15 kettlebell swings 24 kg" },
       ],
       lowEnergy: "Front squat 3×5 @ 45 kg + fentes 2 tours + 12 min d'Echo Bike facile",
