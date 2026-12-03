@@ -23,11 +23,10 @@ hermes doctor
 ```bash
 hermes model
 ```
-Deux choix cohérents :
-- **xAI (Grok)** si tu veux le vrai ton Grok : il faut une clé API xAI (`XAI_API_KEY` dans `~/.hermes/.env`).
-  Choisis le modèle dans la liste proposée : xAI a retiré d'anciens modèles en mai 2026, ne recopie pas un nom vu ailleurs.
-- **Anthropic (Claude)** pour la fiabilité sur les fichiers et le plan : clé API dans `ANTHROPIC_API_KEY`.
-  La personnalité « à la Grok » vient de `SOUL.md`, elle fonctionne avec les deux.
+Choisis **Anthropic** : tu as déjà des crédits API.
+- Crée une clé sur console.anthropic.com, puis colle-la quand `hermes model` la demande (elle est rangée dans `~/.hermes/.env` sous `ANTHROPIC_API_KEY`).
+- Prends un modèle Sonnet dans la liste proposée : assez fin pour modifier ton plan sans le casser, et nettement moins cher qu'un Opus pour des messages quotidiens.
+- Le ton « à la Grok » vient de `SOUL.md`, pas du modèle.
 
 Les clés se saisissent dans le terminal du VPS, jamais dans un chat.
 
@@ -72,10 +71,45 @@ Envoie à Hermès, une par une, les phrases de [`CRON.md`](./CRON.md).
 Écris-lui : « Je fais quoi aujourd'hui ? ». Il doit citer une séance de `plan.json` avec ses 3 blocs.
 S'il répond dans le vide, il ne tourne pas depuis `~/coach`.
 
+## 9. Ton app sur le VPS (pour que le coach la mette à jour)
+L'app lit `plan.json` à chaque ouverture. Si elle est servie depuis le VPS, toute modification du coach apparaît dès que tu recharges la page.
+
+```bash
+cd ~/coach && npm install && npm run build
+```
+```bash
+sudo apt install -y caddy
+```
+```bash
+caddy hash-password
+```
+Copie le résultat, puis remplace le contenu de `/etc/caddy/Caddyfile` (adapte `TON_DOMAINE`, `TON_UTILISATEUR` et le mot de passe chiffré) :
+```
+TON_DOMAINE {
+	basic_auth {
+		robin MOT_DE_PASSE_CHIFFRE
+	}
+	# les données sont lues en direct dans le dépôt : pas besoin de reconstruire l'app
+	handle /data/* {
+		root * /home/TON_UTILISATEUR/coach/public
+		file_server
+	}
+	handle {
+		root * /home/TON_UTILISATEUR/coach/dist
+		file_server
+	}
+}
+```
+```bash
+sudo systemctl reload caddy
+```
+- Avec un nom de domaine pointé sur le VPS, Caddy active le HTTPS tout seul. Sans domaine, n'expose pas l'app : le mot de passe et tes données de santé passeraient en clair.
+- Cette partie n'a pas été testée sur un vrai serveur : si Caddy refuse le fichier, envoie-moi le message d'erreur.
+
 ## Ce que cette V1 ne fait pas
-- **WHOOP en direct** : il lit le dernier export CSV. La connexion à l'API WHOOP (jeton, webhook sur le port 8644) est l'étape suivante.
-- **Mettre à jour l'app web** : il modifie `plan.json` sur le VPS ; l'app publiée ne change que quand elle est republiée.
-- **Tes charges** : il te les demande après la séance et les note dans `coach/log/`.
+- **WHOOP en direct** : il lit le dernier export CSV. La connexion à l'API WHOOP est l'étape suivante.
+- **Voir tes cases cochées** : elles restent dans ton navigateur. Dis-lui « séance faite » sur Telegram : il la marque dans `plan.json` et l'app l'affiche cochée.
+- **Tes charges et tes pesées** : il te les demande et les note dans `coach/log/`.
 
 ## Sécurité
 - Le bot peut lire et écrire dans `~/coach` et lancer des commandes sur le VPS. Ne mets rien d'autre de sensible sur cette machine.

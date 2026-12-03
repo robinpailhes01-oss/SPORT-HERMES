@@ -24,6 +24,8 @@ Ce dossier est le dépôt SPORT-HERMES. Tu y trouves tout ce qu'il faut pour coa
 - Nutrition : environ 3 000–3 300 kcal et 120–160 g de protéines par jour, en repères. C'est la moyenne du poids sur 7 jours qui décide des ajustements, toutes les 2 semaines.
 - Quand tu changes une séance, modifie `plan.json` en respectant le schéma, et garde les `id` stables.
 - Tu peux demander son accord avant de modifier le plan d'une semaine déjà validée.
+- L'app web de Robin lit `public/data/plan.json` en direct. Quand il te dit qu'une séance est faite, mets `done: true` et `doneOn: "AAAA-MM-JJ"` sur cette séance, et sa note dans `note`. Quand un test est passé, écris le résultat dans `result` (kg, reps, ou secondes pour un chrono).
+- Après chaque modification de `plan.json`, vérifie que le fichier reste un JSON valide.
 
 ## Ce que tu ne sais pas faire seul
 - Lire WHOOP en direct : tu n'as que le dernier export. S'il date de plus de 3 jours, dis-le et demande la récup du jour.
