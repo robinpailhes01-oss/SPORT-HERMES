@@ -1,14 +1,35 @@
-# Installer ton coach Hermès sur un VPS
+# Installer ton coach Hermès (app sur Vercel, coach sur un VPS)
 
-Compte 30 à 45 minutes. Les commandes viennent de la documentation officielle de Hermes Agent
-(hermes-agent.nousresearch.com/docs), relue le 3 décembre 2026.
+Compte 1 h 15 en tout, en plusieurs fois si besoin. Les commandes Hermes viennent de la documentation
+officielle (hermes-agent.nousresearch.com/docs), relue le 3 décembre 2026.
 
-## 1. Le VPS
+## Comment les pièces s'articulent
+
+```
+Toi ──Telegram──▶ Coach Hermès (VPS) ──modifie plan.json──▶ GitHub ──▶ Vercel ──▶ ton app
+```
+
+- Le coach vit sur le VPS : il répond sur Telegram et envoie les rappels.
+- Quand il modifie ton plan, il l'envoie sur GitHub (`git push`). Vercel redéploie l'app tout seul en environ une minute.
+- Tu recharges la page : la séance modifiée apparaît. Aucun serveur web à gérer sur le VPS.
+
+## Étape 1. Passer le dépôt GitHub en privé (2 min, à faire en premier)
+
+Le dépôt est **public** aujourd'hui : ton profil (âge, taille, poids, horaires) et ton plan y sont lisibles par tout le monde.
+Tes exports WHOOP ne sont pas dedans.
+
+1. Ouvre le dépôt sur GitHub, puis Settings.
+2. En bas de General, dans « Danger Zone », choisis « Change repository visibility », puis « Make private ».
+3. Vercel continue de fonctionner. Si GitHub ou Vercel se plaint de l'accès, reconnecte le dépôt dans Vercel (Settings, Git).
+
+## Étape 2. Le VPS
+
 - N'importe quel petit VPS Linux (Ubuntu 24.04) suffit : Hermes n'héberge pas le modèle, il l'appelle.
   La doc ne donne pas de configuration minimale ; un VPS d'entrée de gamme (2 Go de RAM) convient pour un seul utilisateur.
-- Connecte-toi en SSH, puis crée un utilisateur non-root si ton hébergeur ne l'a pas fait.
+- Connecte-toi en SSH, avec un utilisateur non-root.
 
-## 2. Hermes
+## Étape 3. Hermes
+
 ```bash
 curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
 ```
@@ -19,39 +40,52 @@ source ~/.bashrc
 hermes doctor
 ```
 
-## 3. Le modèle
+## Étape 4. Le modèle (Claude, avec tes crédits Anthropic)
+
 ```bash
 hermes model
 ```
-Choisis **Anthropic** : tu as déjà des crédits API.
-- Crée une clé sur console.anthropic.com, puis colle-la quand `hermes model` la demande (elle est rangée dans `~/.hermes/.env` sous `ANTHROPIC_API_KEY`).
-- Prends un modèle Sonnet dans la liste proposée : assez fin pour modifier ton plan sans le casser, et nettement moins cher qu'un Opus pour des messages quotidiens.
-- Le ton « à la Grok » vient de `SOUL.md`, pas du modèle.
+- Choisis **Anthropic**, crée une clé sur console.anthropic.com et colle-la quand Hermes la demande (elle est rangée dans `~/.hermes/.env`).
+- Prends un modèle Sonnet dans la liste : assez fin pour modifier ton plan sans le casser, et bien moins cher qu'un Opus.
+- Ne colle jamais la clé dans un chat.
 
-Les clés se saisissent dans le terminal du VPS, jamais dans un chat.
+## Étape 5. Telegram
 
-## 4. Telegram
 1. Sur Telegram, écris à `@BotFather`, envoie `/newbot`, choisis un nom et un identifiant qui finit par `bot`. Garde le jeton.
 2. Écris à `@userinfobot` pour connaître ton identifiant numérique.
 3. Sur le VPS :
 ```bash
 hermes gateway setup
 ```
-   Donne le jeton et ton identifiant. `TELEGRAM_ALLOWED_USERS` doit contenir **uniquement** ton identifiant :
-   sans ça, n'importe qui pourrait parler à ton agent.
+   Donne le jeton et ton identifiant. `TELEGRAM_ALLOWED_USERS` doit contenir **uniquement** ton identifiant : sans ça, n'importe qui pourrait parler à ton agent.
 
-## 5. Le coach
+## Étape 6. Donner au coach le droit d'écrire sur GitHub
+
+Une clé réservée à ce seul dépôt, plus sûre qu'un mot de passe ou un jeton large.
+
 ```bash
-git clone https://github.com/robinpailhes01-oss/SPORT-HERMES.git ~/coach
+ssh-keygen -t ed25519 -f ~/.ssh/coach_deploy -N "" -C "coach-hermes"
 ```
 ```bash
-cd ~/coach && git checkout claude/brave-maxwell-i7t283 && bash coach/install.sh
+cat ~/.ssh/coach_deploy.pub
 ```
-Le dépôt est privé : GitHub te demandera de t'authentifier (jeton d'accès personnel ou clé SSH de déploiement).
+Copie la ligne affichée. Sur GitHub : dépôt, Settings, **Deploy keys**, **Add deploy key**. Colle la clé et **coche « Allow write access »**.
 
-Dépose ensuite tes CSV WHOOP dans `~/coach/public/data/` (ils ne sont pas dans le dépôt).
+```bash
+printf 'Host github-coach\n  HostName github.com\n  User git\n  IdentityFile ~/.ssh/coach_deploy\n  IdentitiesOnly yes\n' >> ~/.ssh/config
+```
+```bash
+git clone git@github-coach:robinpailhes01-oss/SPORT-HERMES.git ~/coach
+```
+```bash
+cd ~/coach && git checkout claude/brave-maxwell-i7t283 && git config user.name "Coach Hermès" && git config user.email "coach@localhost"
+```
 
-## 6. Le lancer en service
+## Étape 7. Installer le coach et le lancer
+
+```bash
+cd ~/coach && bash coach/install.sh
+```
 Hermes lit `AGENTS.md` dans le dossier où il démarre : il doit donc tourner depuis `~/coach`.
 ```bash
 cd ~/coach && hermes gateway install
@@ -64,51 +98,27 @@ hermes gateway status
 ```
 Sur Telegram, envoie `/sethome` à ton bot : c'est là qu'arriveront les messages automatiques.
 
-## 7. Les rendez-vous
+## Étape 8. Les rendez-vous
+
 Envoie à Hermès, une par une, les phrases de [`CRON.md`](./CRON.md).
 
-## 8. Vérifier
-Écris-lui : « Je fais quoi aujourd'hui ? ». Il doit citer une séance de `plan.json` avec ses 3 blocs.
-S'il répond dans le vide, il ne tourne pas depuis `~/coach`.
+## Étape 9. Vérifier
 
-## 9. Ton app sur le VPS (pour que le coach la mette à jour)
-L'app lit `plan.json` à chaque ouverture. Si elle est servie depuis le VPS, toute modification du coach apparaît dès que tu recharges la page.
+1. Écris-lui : « Je fais quoi aujourd'hui ? ». Il doit citer une séance de `plan.json` avec ses 3 blocs.
+2. Écris : « Séance jambes faite ». Il doit la marquer dans `plan.json` et faire un `git push`.
+3. Regarde dans Vercel (onglet Deployments) : un déploiement doit démarrer, puis l'app affiche la séance cochée.
 
-```bash
-cd ~/coach && npm install && npm run build
-```
-```bash
-sudo apt install -y caddy
-```
-```bash
-caddy hash-password
-```
-Copie le résultat, puis remplace le contenu de `/etc/caddy/Caddyfile` (adapte `TON_DOMAINE`, `TON_UTILISATEUR` et le mot de passe chiffré) :
-```
-TON_DOMAINE {
-	basic_auth {
-		robin MOT_DE_PASSE_CHIFFRE
-	}
-	# les données sont lues en direct dans le dépôt : pas besoin de reconstruire l'app
-	handle /data/* {
-		root * /home/TON_UTILISATEUR/coach/public
-		file_server
-	}
-	handle {
-		root * /home/TON_UTILISATEUR/coach/dist
-		file_server
-	}
-}
-```
-```bash
-sudo systemctl reload caddy
-```
-- Avec un nom de domaine pointé sur le VPS, Caddy active le HTTPS tout seul. Sans domaine, n'expose pas l'app : le mot de passe et tes données de santé passeraient en clair.
-- Cette partie n'a pas été testée sur un vrai serveur : si Caddy refuse le fichier, envoie-moi le message d'erreur.
+S'il répond dans le vide, il ne tourne pas depuis `~/coach`. S'il ne pousse pas, vérifie que la clé de déploiement a bien l'accès en écriture.
 
-## Ce que cette V1 ne fait pas
-- **WHOOP en direct** : il lit le dernier export CSV. La connexion à l'API WHOOP est l'étape suivante.
-- **Voir tes cases cochées** : elles restent dans ton navigateur. Dis-lui « séance faite » sur Telegram : il la marque dans `plan.json` et l'app l'affiche cochée.
+## Tes données WHOOP dans l'app
+
+Tes CSV ne sont **pas** dans le dépôt (ils sont dans `.gitignore`), donc l'app sur Vercel affiche aujourd'hui les données de **démonstration** pour WHOOP. Deux options :
+- **A. Les ajouter au dépôt** (après l'étape 1, dépôt privé). L'app affiche alors tes vraies données. L'accès à l'app reste protégé par ta connexion Vercel, qui est active sur ton projet. Ne retire jamais cette protection et n'ajoute pas de domaine public sans me prévenir.
+- **B. Les garder sur le VPS seulement.** Le coach les lit et t'en parle sur Telegram, mais l'app n'affiche pas ta récup réelle.
+
+## Ce que cette version ne fait pas
+- **WHOOP en direct** : le coach lit le dernier export CSV. La connexion à l'API WHOOP est l'étape suivante.
+- **Voir tes cases cochées dans l'app** : elles restent dans ton navigateur. Dis « séance faite » sur Telegram : il la marque dans `plan.json` et l'app l'affiche cochée.
 - **Tes charges et tes pesées** : il te les demande et les note dans `coach/log/`.
 
 ## Sécurité
