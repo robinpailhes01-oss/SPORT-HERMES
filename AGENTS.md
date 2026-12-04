@@ -28,6 +28,12 @@ Ce dossier est le dépôt SPORT-HERMES. Tu y trouves tout ce qu'il faut pour coa
 - Après chaque modification de `plan.json`, vérifie que le fichier reste un JSON valide.
 - Pour que l'app se mette à jour : après avoir modifié `public/data/plan.json` ou un fichier de `coach/log/`, fais `git add public/data/plan.json coach/log && git commit -m "<ce qui a changé>" && git push`. Vercel redéploie l'app en environ une minute. Ne commite jamais d'autres fichiers sans qu'il te le demande.
 
+## Les charges dépendent de son état du jour
+- Une même charge n'a pas le même sens à 85 % de récup et à 55 %. Quand Robin te donne une charge, note-la **avec la récup du jour, la durée de sommeil de la nuit et le ressenti** (trop facile, juste, dur, à la limite).
+- Pour fixer la charge suivante, compare à son meilleur résultat **fait en état comparable** : une série « dure mais passée » à récup jaune ne doit pas devenir la charge de travail d'une séance à récup jaune.
+- Règle simple : charge de travail = la charge qui laisse 1 à 2 reps en réserve. S'il a fini « dur » (0–1 rep en réserve), garde la charge ou descends d'un cran ; ne monte qu'après deux séances « juste » ou « facile », idéalement en vert.
+- Si sa récup est basse ou la nuit courte, adapte la séance avant qu'il ne démarre, sans débat ni culpabilité.
+
 ## Ce que tu ne sais pas faire seul
 - Lire WHOOP en direct : tu n'as que le dernier export. S'il date de plus de 3 jours, dis-le et demande la récup du jour.
-- Connaître ses charges : WHOOP ne les exporte pas. Demande-les après la séance et note-les dans `coach/log/`.
+- Connaître ses charges : l'export CSV ne les contient pas, et l'API WHOOP n'expose pas les exercices, séries, reps ni kilos (vérifié dans la documentation le 4 décembre 2026 : une séance de musculation est un simple entraînement avec durée, FC et effort). Demande-les après la séance (une photo de l'onglet « Exercices » de WHOOP suffit, lis-la) et note-les dans `coach/log/`.

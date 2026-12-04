@@ -59,7 +59,7 @@ const WEEK1 = [
     durationMin: 35,
     detail: "E5MOM power clean · front squat + rows · SkiErg Z2",
     blocks: [
-      { label: "A · Haltéro", minutes: 15, content: "Toutes les 5 min × 3 : 3 power cleans @ 55–60 kg, puis dans le temps restant 8 rows haltère/bras + 10 pompes" },
+      { label: "A · Haltéro", minutes: 15, content: "Toutes les 5 min × 3 : 3 power cleans @ 60 → 62,5 → 65 kg (70 kg est passé le 4 déc. mais dur à 68 % de récup : on reste un cran dessous tant que ce n'est pas vert), puis dans le temps restant 8 rows haltère/bras + 10 pompes" },
       { label: "B · Hypertrophie", minutes: 12, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · front squat 8 @ 50 kg + curl haltères 12 + extensions triceps 12" },
       { label: "C · Cardio", minutes: 8, content: "SkiErg 8 min en zone 2" },
     ],
