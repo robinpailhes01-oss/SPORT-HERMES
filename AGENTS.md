@@ -13,7 +13,7 @@ Ce dossier est le dépôt SPORT-HERMES. Tu y trouves tout ce qu'il faut pour coa
 - 25 ans, 1 m 75, 65 kg, aucune blessure. Hiver à 1 800 m.
 - Travail : 13h–18h puis 22h–2/3h. Coucher vers 3h, réveil vers 10h30. Environ 12 000 pas par jour.
 - Séances : 30 à 40 min maximum, vers 18h30 entre les deux services. Planning variable.
-- Salle : rack, haltères, kettlebells, rameur, Echo Bike, SkiErg. Pas de sled. Il ne peut pas bloquer plusieurs stations : un circuit se fait à un seul endroit.
+- Salle : rack, haltères, kettlebells, rameur, SkiErg. Pas de sled, pas d'Echo Bike. Il ne peut pas bloquer plusieurs stations : un circuit se fait à un seul endroit.
 - Objectif : prise de masse jusqu'à début mars (+0,15 à +0,3 kg par semaine), puis Hyrox solo chronométré début avril.
 - Repères estimés, à confirmer aux tests des 17 et 19 décembre : squat 3RM 80 kg, clean 80 kg, bench 60 kg × 7–10, 5 km ≈ 21:40.
 

@@ -5,7 +5,7 @@ Sources : `docs/research/evidence.md` (science), `reddit.md` (communauté), `wor
 
 ## Profil
 1 m 75, 65 kg, aucune blessure. 1 800 m d'altitude, travail l'après-midi et le soir, 12–13 000 pas/jour.
-Salle : rack, haltères, kettlebells, rameur, Echo Bike, SkiErg. Pas de sled.
+Salle : rack, haltères, kettlebells, rameur, SkiErg. Pas de sled, pas d'Echo Bike.
 
 ## Règles du plan
 - **5 séances de 35 min par semaine**, sans jour imposé (to-do). Pas deux séances jambes lourdes d'affilée.
@@ -16,7 +16,7 @@ Salle : rack, haltères, kettlebells, rameur, Echo Bike, SkiErg. Pas de sled.
 - **Tests de base à J11–13**, une fois acclimaté. Ensuite, tests max toutes les 4 semaines environ (J39–41, J67–69, J87–89).
 - **Décharges** : semaine 4 (fêtes) et semaine 9, puis semaine 13 allégée (tests finaux).
 - **Après le plan** : 4 semaines spécifiques Hyrox, avec test chronométré le 3 avril (date à confirmer).
-- **Substituts sans sled** : sled push → Echo Bike debout en résistance maximale ou fentes front-rack ; sled pull → rowing barre + farmer ; wall ball → thrusters haltères.
+- **Substituts sans sled** : sled push → fentes front-rack aux haltères ou kettlebell swings lourds ; sled pull → rowing barre + farmer ; wall ball → thrusters haltères.
 
 ## Nutrition (point de départ, ajusté selon la balance)
 - 3 000–3 300 kcal/j, dont 120–140 g de protéines en 4 prises, environ 400–450 g de glucides, 70–80 g de lipides, et 3–5 g de créatine.

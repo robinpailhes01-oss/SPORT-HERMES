@@ -122,7 +122,7 @@
                   "content": "EMOM 10 à RPE 7 : minutes impaires 12 cal rameur, minutes paires 15 kettlebell swings 24 kg"
                 }
               ],
-              "lowEnergy": "Front squat 3×5 @ 45 kg + fentes 2 tours + 12 min d'Echo Bike facile",
+              "lowEnergy": "Front squat 3×5 @ 45 kg + fentes 2 tours + 12 min de rameur facile",
               "source": "Front squat 5×3 : CrossFit.com 17/11/2026 · rameur + fentes : CrossFit.com 28/11/2026, adaptés",
               "done": false,
               "doneOn": null,
@@ -143,7 +143,7 @@
               "id": "w1-bas",
               "title": "Bas du corps — Squat",
               "type": "force",
-              "detail": "Squat 5×5 · fentes + SDT roumain · Echo Bike Z2",
+              "detail": "Squat 5×5 · fentes + SDT roumain · rameur Z2",
               "durationMin": 35,
               "blocks": [
                 {
@@ -159,10 +159,10 @@
                 {
                   "label": "C · Cardio",
                   "minutes": 10,
-                  "content": "Echo Bike 10 min en zone 2 (tu peux parler, FC ~130–145)"
+                  "content": "Rameur 10 min en zone 2 (tu peux parler, FC ~130–145)"
                 }
               ],
-              "lowEnergy": "Squat 3×5 @ 55 kg + 15 min d'Echo Bike facile",
+              "lowEnergy": "Squat 3×5 @ 55 kg + 15 min de rameur facile",
               "source": "Squat 5×5 : CrossFit.com 02/12/2026 · mollets : recommandation WYS (étude HYROX Bath)",
               "done": false,
               "doneOn": null,
@@ -201,7 +201,7 @@
               "id": "w1-halt",
               "title": "Haltéro + full body",
               "type": "hypertrophie",
-              "detail": "E5MOM power clean · front squat + rows · SkiErg Z2",
+              "detail": "E5MOM power clean · goblet squat + bras · SkiErg Z2",
               "durationMin": 35,
               "blocks": [
                 {
@@ -212,7 +212,7 @@
                 {
                   "label": "B · Hypertrophie",
                   "minutes": 12,
-                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · front squat 8 @ 50 kg + curl haltères 12 + extensions triceps 12"
+                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · goblet squat 10 (un haltère lourd) + curl haltères 12 + extensions triceps 12"
                 },
                 {
                   "label": "C · Cardio",
@@ -236,7 +236,7 @@
                 {
                   "label": "A · Cardio",
                   "minutes": 30,
-                  "content": "3 × 10 min sans pause : Echo Bike → rameur → SkiErg, en zone 2 (respiration nasale si possible)"
+                  "content": "3 × 10 min sans pause : rameur → SkiErg → rameur, en zone 2 (respiration nasale si possible)"
                 },
                 {
                   "label": "B · Gainage",
@@ -273,7 +273,7 @@
                   "content": "EMOM 12 (RPE 6, on reste frais) : 12 cal rameur / 10 thrusters haltères 2×12,5 kg / 10 fentes kettlebell"
                 }
               ],
-              "lowEnergy": "Blocs A et B seulement, puis 10 min de vélo facile",
+              "lowEnergy": "Blocs A et B seulement, puis 10 min de rameur facile",
               "source": "Big EMOM : WYS Training (wall ball → thrusters haltères)",
               "done": false,
               "doneOn": null,
