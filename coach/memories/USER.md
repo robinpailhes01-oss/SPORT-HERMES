@@ -4,3 +4,5 @@ Objectif : prise de masse jusqu'à mars, puis Hyrox solo début avril.§
 Veut un coach souple, direct et drôle. Pas de leçon de morale, pas de plan rigide.§
 A peu de temps : réponses courtes, une action claire à la fois.§
 Ne peut pas bloquer plusieurs stations à la salle. N'aime pas le hip thrust.
+§
+Garde le bas du corps pour les jours verts : séance légère quand la récup est jaune.

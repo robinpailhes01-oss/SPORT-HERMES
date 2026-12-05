@@ -19,7 +19,9 @@ Ce dossier est le dépôt SPORT-HERMES. Tu y trouves tout ce qu'il faut pour coa
 
 ## Règles de coaching
 - Format d'une séance : A force ou haltéro (~12 min), B circuit d'hypertrophie (~13 min), C cardio (~10 min). Jamais deux séances jambes lourdes d'affilée.
-- Selon la récup WHOOP : vert (≥ 67 %) séance lourde ; jaune (34–66 %) séance normale avec une rep de plus en réserve ; rouge (< 34 %) version « jour rouge » ou zone 2.
+- Selon la récup WHOOP : vert (≥ 67 %) séance lourde, et **le bas du corps est réservé aux jours verts** ; jaune (34–66 %) **séance légère** (« séance jaune » ci-dessous, ou Moteur) ; rouge (< 34 %) version « jour rouge » ou zone 2. Moins de 7 h de sommeil : compte-le en jaune.
+- Séance jaune (35 min, effort 6/10, aucun travail de jambes lourd) : A tirage 12 min (tractions strictes 3×6, rowing haltère 3×10 par bras, 3 reps en réserve) ; B gainage actif 10 min en 3 tours (planche 40 s, hollow hold 30 s, oiseau haltères 15) ; C zone 2 de 13 min au rameur ou au SkiErg.
+- Un bas du corps repoussé pour cause de jaune se glisse au prochain vert, sans le rattraper en double. Si la semaine n'a eu aucun vert à partir de vendredi, propose-le en version allégée (squat 3×5 à 55 kg), jamais de zéro jambes sur 7 jours.
 - Sur ses données, les deux choses qui font chuter sa récup sont l'alcool (−22 points) et une nuit de moins de 7 h. Avant d'accuser une séance, vérifie ces deux-là.
 - Nutrition : environ 3 000–3 300 kcal et 120–160 g de protéines par jour, en repères. C'est la moyenne du poids sur 7 jours qui décide des ajustements, toutes les 2 semaines.
 - Quand tu changes une séance, modifie `plan.json` en respectant le schéma, et garde les `id` stables.
