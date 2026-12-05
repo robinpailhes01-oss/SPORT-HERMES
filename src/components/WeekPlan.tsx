@@ -20,6 +20,7 @@ export const TYPE_LABEL: Record<SessionType, string> = {
   intervalles: "Intervalles",
   hyrox: "Hyrox",
   mobilite: "Mobilité",
+  gainage: "Gainage",
   autre: "Autre",
 };
 
@@ -176,6 +177,7 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
             <span className="text-faint">
               {TYPE_LABEL[session.type]}
               {session.durationMin ? ` · ${session.durationMin} min` : ""}
+              {session.optional ? " · au choix" : ""}
             </span>
           )
         }
@@ -221,6 +223,22 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
                       <span className="text-[12px] font-medium text-text">{b.label}</span>
                       <span className="mono text-[11px] text-muted">{b.minutes} min</span>
                       <span className="col-span-2 text-[13px] leading-5 text-muted">{b.content}</span>
+                      {b.links?.length ? (
+                        <span className="col-span-2 flex flex-wrap gap-x-4">
+                          {b.links.map((l) => (
+                            <a
+                              key={l.url}
+                              href={l.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex min-h-11 items-center text-[12px] underline decoration-white/25 underline-offset-2 hover:text-text"
+                              style={{ color: color.strain }}
+                            >
+                              ▶ {l.label}
+                            </a>
+                          ))}
+                        </span>
+                      ) : null}
                     </li>
                   ))}
                   {session.lowEnergy ? (

@@ -7,7 +7,7 @@
  */
 import type { DayKey } from "./whoop";
 
-export type SessionType = "force" | "hypertrophie" | "zone2" | "intervalles" | "hyrox" | "mobilite" | "autre";
+export type SessionType = "force" | "hypertrophie" | "zone2" | "intervalles" | "hyrox" | "mobilite" | "gainage" | "autre";
 
 export interface PlanSession {
   id: string;
@@ -28,12 +28,16 @@ export interface PlanSession {
   lowEnergy?: string | null;
   /** d'où vient la séance (coach, compte, post) */
   source?: string | null;
+  /** séance au choix (ex. jour jaune) : s'ajoute aux séances de la semaine */
+  optional?: boolean;
 }
 
 export interface SessionBlock {
   label: string;
   minutes: number;
   content: string;
+  /** vidéos de démonstration */
+  links?: { label: string; url: string }[];
 }
 
 export type BenchmarkUnit = "kg" | "reps" | "s";

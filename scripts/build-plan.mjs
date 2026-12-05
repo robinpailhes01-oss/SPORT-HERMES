@@ -169,17 +169,41 @@ const BLOCKS = [
   { id: "b3", name: "Masse · Intensification", goal: "Charges lourdes, volume stable, premiers éléments Hyrox sous fatigue, tests finaux.", weeks: [10, 13] },
 ];
 
+// ─── Séance gainage (jour jaune), au choix chaque semaine ───
+const YT = "https://www.youtube.com/watch?v=";
+const GAINAGE = {
+  key: "gainage",
+  title: "Gainage — super séries",
+  type: "gainage",
+  optional: true,
+  durationMin: 35,
+  detail: "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+  blocks: [
+    { label: "Échauffement", minutes: 4, content: "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+      links: [{ label: "Bird dog", url: YT + "ZmW47SX0lts" }, { label: "Planche", url: YT + "mZHi6FmOTm8" }] },
+    { label: "Super série 1 · anti-rotation", minutes: 6, content: "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+      links: [{ label: "Pallof press", url: YT + "vMv5vcJ3nAU" }, { label: "Bûche (wood chop)", url: YT + "WkxqAH6ywU4" }] },
+    { label: "Super série 2 · suspension", minutes: 6, content: "3 tours, repos 45 s : toes-to-bar strict 5 reps sans élan (jaune bas ou nuit < 7 h : hanging knee raise) + hollow hold 20 s. Vert : 4e tour",
+      links: [{ label: "Toes-to-bar strict", url: YT + "S2QVHl6DoNo" }, { label: "Hanging knee raise", url: YT + "TYSXSJQqBlI" }, { label: "Hollow hold", url: YT + "LBCaTGWOvQY" }] },
+    { label: "Super série 3 · portés et sol", minutes: 7, content: "3 tours, repos 45 s : suitcase carry 20 m/côté (kettlebell 16 kg) + planche latérale 20–25 s/côté + planche longue 20 s",
+      links: [{ label: "Suitcase carry", url: YT + "LJaq4BS7KpE" }, { label: "Planche latérale", url: YT + "hAWS7C17uJY" }, { label: "Planche longue", url: YT + "4hQmAsF9iL4" }] },
+    { label: "Zone 2", minutes: 12, content: "Rameur ou SkiErg, tu dois pouvoir parler" },
+  ],
+  lowEnergy: "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
+  source: "Recherche sur le tronc et le gainage, vidéos de démonstration choisies pour chaque exercice",
+};
+
 const weeks = [];
 const toSession = (w, s) => ({
   id: `w${w}-${s.key}`, title: s.title, type: s.type, detail: s.detail, durationMin: s.durationMin ?? 35,
-  blocks: s.blocks ?? null, lowEnergy: s.lowEnergy ?? null, source: s.source ?? null, done: false, doneOn: null, note: null,
+  blocks: s.blocks ?? null, lowEnergy: s.lowEnergy ?? null, source: s.source ?? null, ...(s.optional ? { optional: true } : {}), done: false, doneOn: null, note: null,
 });
-const week0 = { id: "w0", index: 0, start: WEEK0.start, end: WEEK0.end, status: "validated", focus: WEEK0.focus, sessions: WEEK0.sessions.map((s) => toSession(0, s)), tests: [] };
+const week0 = { id: "w0", index: 0, start: WEEK0.start, end: WEEK0.end, status: "validated", focus: WEEK0.focus, sessions: [...WEEK0.sessions, GAINAGE].map((s) => toSession(0, s)), tests: [] };
 for (let w = 1; w <= 13; w++) {
   const start = add(START, (w - 1) * 7);
   const end = w === 13 ? add(START, DAYS - 1) : add(start, 6);
   const detailed = w === 1;
-  const sessions = (detailed ? WEEK1 : DRAFT).map((s) => ({
+  const sessions = [...(detailed ? WEEK1 : DRAFT).map((s) => ({
     id: `w${w}-${s.key}`,
     title: s.title,
     type: s.type,
@@ -191,7 +215,7 @@ for (let w = 1; w <= 13; w++) {
     done: false,
     doneOn: null,
     note: null,
-  }));
+  })), toSession(w, GAINAGE)];
   const tests = TESTS.filter((t) => t.date >= start && t.date <= end).flatMap((t) =>
     t.ids.map((id) => {
       const b = BENCHMARKS.find((x) => x.id === id);

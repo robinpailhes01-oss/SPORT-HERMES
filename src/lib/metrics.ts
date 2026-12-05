@@ -39,10 +39,10 @@ export const VERDICTS: Record<RecoveryZone, Verdict> = {
     prefer: ["force", "hypertrophie", "intervalles", "hyrox"],
   },
   mid: {
-    title: "Séance prévue, intensité maîtrisée.",
-    advice: "Fais ta séance, sans aller chercher le max.",
-    strain: [10, 14],
-    prefer: ["hypertrophie", "force", "zone2"],
+    title: "Séance légère aujourd'hui.",
+    advice: "Jaune : le bas du corps attend un jour vert. Gainage ou zone 2.",
+    strain: [8, 12],
+    prefer: ["gainage", "zone2", "hypertrophie"],
   },
   low: {
     title: "Journée légère.",

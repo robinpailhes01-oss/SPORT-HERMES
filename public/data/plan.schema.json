@@ -53,6 +53,7 @@
             "intervalles",
             "hyrox",
             "mobilite",
+            "gainage",
             "autre"
           ]
         },
@@ -106,6 +107,24 @@
               },
               "content": {
                 "type": "string"
+              },
+              "links": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "label",
+                    "url"
+                  ],
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  }
+                }
               }
             }
           }
@@ -122,6 +141,10 @@
             "string",
             "null"
           ]
+        },
+        "optional": {
+          "type": "boolean",
+          "description": "séance au choix (ex. jour jaune), s'ajoute aux séances de la semaine"
         }
       }
     },
