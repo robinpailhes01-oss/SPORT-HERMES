@@ -8,6 +8,7 @@ import { Header } from "@/components/Header";
 import { Halo } from "@/components/Halo";
 import { Hero } from "@/components/Hero";
 import { WeekPlan } from "@/components/WeekPlan";
+import { AgentChat } from "@/components/AgentChat";
 import { Evening } from "@/components/Evening";
 import { WeekGoals } from "@/components/WeekGoals";
 import { PlanTimeline } from "@/components/PlanTimeline";
@@ -162,6 +163,7 @@ function Dashboard() {
           ) : null}
         </footer>
       </div>
+      <AgentChat />
     </>
   );
 }

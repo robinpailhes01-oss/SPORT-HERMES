@@ -163,6 +163,7 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
   const reduce = useReducedMotion();
   const red = recoveryZone(model.byDay.get(selected)?.recovery) === "low";
   const hasDetail = !!(session.blocks?.length || session.lowEnergy);
+  const timedBlocks = (session.blocks ?? []).filter((b) => b.timer);
 
   return (
     <li className="border-b border-hairline last:border-b-0">
@@ -199,6 +200,21 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
         ) : null}
       </TickRow>
       {mark.done && mark.doneOn ? <Review doneOn={mark.doneOn} plannedMin={session.durationMin ?? 35} /> : null}
+      {timedBlocks.length && !mark.done && !disabled ? (
+        <div className="flex flex-wrap gap-2 pb-1 pl-[50px] pr-2" role="group" aria-label="Chronos de la séance">
+          {timedBlocks.map((b) => (
+            <button
+              key={b.label}
+              type="button"
+              onClick={() => setTimerBlock(b)}
+              className="inline-flex min-h-11 max-w-full items-center gap-1.5 rounded-[10px] border border-line bg-white/[0.05] px-3 text-[12px] font-medium text-text hover:bg-white/[0.09]"
+            >
+              <span aria-hidden>⏱</span>
+              <span className="truncate">{b.label}</span>
+            </button>
+          ))}
+        </div>
+      ) : null}
       {hasDetail ? (
         <div className="pb-2 pl-[50px] pr-2">
           <button
