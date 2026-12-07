@@ -32,12 +32,27 @@ export interface PlanSession {
   optional?: boolean;
 }
 
+/** Un exercice chronométré (work = secondes) ou compté en répétitions (reps = texte affiché). */
+export interface TimerStep {
+  label: string;
+  work?: number;
+  reps?: string;
+}
+
+export interface BlockTimer {
+  rounds: number;
+  restBetweenRounds?: number;
+  steps: TimerStep[];
+}
+
 export interface SessionBlock {
   label: string;
   minutes: number;
   content: string;
   /** vidéos de démonstration */
   links?: { label: string; url: string }[];
+  /** chrono guidé de ce bloc */
+  timer?: BlockTimer;
 }
 
 export type BenchmarkUnit = "kg" | "reps" | "s";

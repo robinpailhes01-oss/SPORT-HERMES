@@ -163,7 +163,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -182,7 +204,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -201,12 +237,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -287,7 +358,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 2,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Gainage · suspension",
@@ -302,7 +395,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Hanging knee raise",
+                        "reps": "6 à 8 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Gainage · finisher",
@@ -317,22 +424,76 @@
                       "label": "Planche latérale",
                       "url": "https://www.youtube.com/watch?v=hAWS7C17uJY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "A · Force",
                   "minutes": 12,
-                  "content": "Développé couché : montée (par exemple 30 kg ×8, 40 kg ×5, 47,5 kg ×3), puis 5×5 @ 52,5 kg (2–3 reps en réserve), repos 2 min"
+                  "content": "Développé couché : montée (par exemple 30 kg ×8, 40 kg ×5, 47,5 kg ×3), puis 5×5 @ 52,5 kg (2–3 reps en réserve), repos 2 min",
+                  "timer": {
+                    "rounds": 5,
+                    "restBetweenRounds": 120,
+                    "steps": [
+                      {
+                        "label": "Développé couché · 52,5 kg",
+                        "reps": "5 reps, 2 à 3 en réserve"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "B · Hypertrophie",
                   "minutes": 13,
-                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · tractions strictes (max −3 après les genoux) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15"
+                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · tractions strictes (max −3 après les genoux) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15",
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 90,
+                    "steps": [
+                      {
+                        "label": "Tractions strictes",
+                        "reps": "max −3"
+                      },
+                      {
+                        "label": "Développé incliné haltères",
+                        "reps": "10 reps · 2×18 kg"
+                      },
+                      {
+                        "label": "Élévations latérales",
+                        "reps": "15 reps"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Option cardio",
                   "minutes": 10,
-                  "content": "Rameur 10 min en zone 2, seulement si tu as encore de l'énergie"
+                  "content": "Rameur 10 min en zone 2, seulement si tu as encore de l'énergie",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Rameur · zone 2",
+                        "work": 600
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "gainage seul (15 min), ou bench 3×5 @ 47,5 kg + tractions 3×5 + 10 min de rameur facile",
@@ -458,7 +619,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -477,7 +660,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -496,12 +693,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -622,7 +854,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -641,7 +895,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -660,12 +928,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -819,7 +1122,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -838,7 +1163,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -857,12 +1196,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -983,7 +1357,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -1002,7 +1398,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -1021,12 +1431,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -1156,7 +1601,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -1175,7 +1642,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -1194,12 +1675,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -1320,7 +1836,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -1339,7 +1877,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -1358,12 +1910,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -1517,7 +2104,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -1536,7 +2145,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -1555,12 +2178,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -1681,7 +2339,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -1700,7 +2380,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -1719,12 +2413,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -1845,7 +2574,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -1864,7 +2615,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -1883,12 +2648,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -2018,7 +2818,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -2037,7 +2859,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -2056,12 +2892,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -2215,7 +3086,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -2234,7 +3127,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -2253,12 +3160,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -2379,7 +3321,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -2398,7 +3362,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -2417,12 +3395,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
@@ -2543,7 +3556,29 @@
                       "label": "Bûche (wood chop)",
                       "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 30,
+                    "steps": [
+                      {
+                        "label": "Pallof press · côté gauche",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Pallof press · côté droit",
+                        "reps": "8 à 10 · tenue 2 s"
+                      },
+                      {
+                        "label": "Bûche · côté gauche",
+                        "reps": "10, de haut en bas"
+                      },
+                      {
+                        "label": "Bûche · côté droit",
+                        "reps": "10, de haut en bas"
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 2 · suspension",
@@ -2562,7 +3597,21 @@
                       "label": "Hollow hold",
                       "url": "https://www.youtube.com/watch?v=LBCaTGWOvQY"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Super série 3 · portés et sol",
@@ -2581,12 +3630,47 @@
                       "label": "Planche longue",
                       "url": "https://www.youtube.com/watch?v=4hQmAsF9iL4"
                     }
-                  ]
+                  ],
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 45,
+                    "steps": [
+                      {
+                        "label": "Suitcase carry · côté gauche",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Suitcase carry · côté droit",
+                        "reps": "20 m · kettlebell 16 kg"
+                      },
+                      {
+                        "label": "Planche latérale · côté gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · côté droit",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche longue",
+                        "work": 20
+                      }
+                    ]
+                  }
                 },
                 {
                   "label": "Zone 2",
                   "minutes": 12,
-                  "content": "Rameur ou SkiErg, tu dois pouvoir parler"
+                  "content": "Rameur ou SkiErg, tu dois pouvoir parler",
+                  "timer": {
+                    "rounds": 1,
+                    "steps": [
+                      {
+                        "label": "Zone 2 · rameur ou SkiErg",
+                        "work": 720
+                      }
+                    ]
+                  }
                 }
               ],
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",

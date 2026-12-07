@@ -200,6 +200,27 @@ const GAINAGE = {
   source: "Recherche sur le tronc et le gainage, vidéos de démonstration choisies pour chaque exercice",
 };
 
+// ─── Chronos guidés (bouton « Lancer le chrono » dans l'app) ───
+const reps = (label, r) => ({ label, reps: r });
+const hold = (label, s) => ({ label, work: s });
+const lr = (label, make) => [make(`${label} · côté gauche`), make(`${label} · côté droit`)];
+const attach = (blocks, map) => blocks.forEach((b) => { if (map[b.label]) b.timer = map[b.label]; });
+const antiRot = (rounds) => ({ rounds, restBetweenRounds: 30, steps: [...lr("Pallof press", (l) => reps(l, "8 à 10 · tenue 2 s")), ...lr("Bûche", (l) => reps(l, "10, de haut en bas"))] });
+attach(GAINAGE.blocks, {
+  "Super série 1 · anti-rotation": antiRot(3),
+  "Super série 2 · suspension": { rounds: 3, restBetweenRounds: 45, steps: [reps("Toes-to-bar strict", "5 reps, sans élan"), hold("Hollow hold", 20)] },
+  "Super série 3 · portés et sol": { rounds: 3, restBetweenRounds: 45, steps: [...lr("Suitcase carry", (l) => reps(l, "20 m · kettlebell 16 kg")), ...lr("Planche latérale", (l) => hold(l, 20)), hold("Planche longue", 20)] },
+  "Zone 2": { rounds: 1, steps: [hold("Zone 2 · rameur ou SkiErg", 720)] },
+});
+attach(WEEK1.find((s) => s.key === "haut").blocks, {
+  "Gainage · anti-rotation": antiRot(2),
+  "Gainage · suspension": { rounds: 3, restBetweenRounds: 45, steps: [reps("Hanging knee raise", "6 à 8 reps, sans élan"), hold("Hollow hold", 20)] },
+  "Gainage · finisher": { rounds: 1, steps: [hold("Planche longue", 20), ...lr("Planche latérale", (l) => hold(l, 20))] },
+  "A · Force": { rounds: 5, restBetweenRounds: 120, steps: [reps("Développé couché · 52,5 kg", "5 reps, 2 à 3 en réserve")] },
+  "B · Hypertrophie": { rounds: 3, restBetweenRounds: 90, steps: [reps("Tractions strictes", "max −3"), reps("Développé incliné haltères", "10 reps · 2×18 kg"), reps("Élévations latérales", "15 reps")] },
+  "Option cardio": { rounds: 1, steps: [hold("Rameur · zone 2", 600)] },
+});
+
 const weeks = [];
 const toSession = (w, s) => ({
   id: `w${w}-${s.key}`, title: s.title, type: s.type, detail: s.detail, durationMin: s.durationMin ?? 35,

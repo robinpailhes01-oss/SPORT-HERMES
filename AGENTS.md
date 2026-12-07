@@ -36,6 +36,7 @@ Ce dossier est le dépôt SPORT-HERMES. Tu y trouves tout ce qu'il faut pour coa
 - Tu peux demander son accord avant de modifier le plan d'une semaine déjà validée.
 - L'app web de Robin lit `public/data/plan.json` en direct. Quand il te dit qu'une séance est faite, mets `done: true` et `doneOn: "AAAA-MM-JJ"` sur cette séance, et sa note dans `note`. Quand un test est passé, écris le résultat dans `result` (kg, reps, ou secondes pour un chrono).
 - Après chaque modification de `plan.json`, vérifie que le fichier reste un JSON valide.
+- Chaque bloc d'une séance peut avoir un `timer` (`rounds`, `restBetweenRounds`, `steps` avec `work` en secondes ou `reps` en texte) : l'app affiche alors un bouton « Lancer le chrono ». Quand tu écris ou modifies un bloc avec des exercices en tours, ajoute son `timer` (voir `public/data/plan.schema.json`).
 - Pour que l'app se mette à jour : après avoir modifié `public/data/plan.json` ou un fichier de `coach/log/`, fais `git add public/data/plan.json coach/log && git commit -m "<ce qui a changé>" && git push`. Vercel redéploie l'app en environ une minute. Ne commite jamais d'autres fichiers sans qu'il te le demande.
 
 ## Les charges dépendent de son état du jour

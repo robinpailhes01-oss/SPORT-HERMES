@@ -125,6 +125,45 @@
                     }
                   }
                 }
+              },
+              "timer": {
+                "type": "object",
+                "required": [
+                  "rounds",
+                  "steps"
+                ],
+                "properties": {
+                  "rounds": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "restBetweenRounds": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "steps": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "label"
+                      ],
+                      "properties": {
+                        "label": {
+                          "type": "string"
+                        },
+                        "work": {
+                          "type": "integer",
+                          "description": "secondes (exercice chronométré)"
+                        },
+                        "reps": {
+                          "type": "string",
+                          "description": "répétitions (l'utilisateur appuie sur Fait)"
+                        }
+                      }
+                    }
+                  }
+                }
               }
             }
           }

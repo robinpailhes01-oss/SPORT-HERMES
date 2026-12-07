@@ -10,7 +10,8 @@ import { recoveryZone, sessionReview } from "@/lib/metrics";
 import { formatDuration, formatNumber } from "@/lib/format";
 import { dayOrdinal, formatBench, formatDayMonth, formatDayShort, formatWeekdayShort } from "@/lib/format";
 import { color, duration, ease } from "@/lib/tokens";
-import type { PlanSession, PlanWeek, SessionType } from "@/types/plan";
+import type { PlanSession, PlanWeek, SessionBlock, SessionType } from "@/types/plan";
+import { WorkoutTimer } from "./WorkoutTimer";
 import { cn } from "@/lib/utils";
 
 export const TYPE_LABEL: Record<SessionType, string> = {
@@ -158,6 +159,7 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
   const mark = sessionMark(session, tracking, model.today);
   const [editing, setEditing] = useState(false);
   const [open, setOpen] = useState(false);
+  const [timerBlock, setTimerBlock] = useState<SessionBlock | null>(null);
   const reduce = useReducedMotion();
   const red = recoveryZone(model.byDay.get(selected)?.recovery) === "low";
   const hasDetail = !!(session.blocks?.length || session.lowEnergy);
@@ -223,9 +225,9 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
                       <span className="text-[12px] font-medium text-text">{b.label}</span>
                       <span className="mono text-[11px] text-muted">{b.minutes} min</span>
                       <span className="col-span-2 text-[13px] leading-5 text-muted">{b.content}</span>
-                      {b.links?.length ? (
+                      {b.links?.length || b.timer ? (
                         <span className="col-span-2 flex flex-wrap gap-x-4">
-                          {b.links.map((l) => (
+                          {(b.links ?? []).map((l) => (
                             <a
                               key={l.url}
                               href={l.url}
@@ -237,6 +239,15 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
                               ▶ {l.label}
                             </a>
                           ))}
+                          {b.timer ? (
+                            <button
+                              type="button"
+                              onClick={() => setTimerBlock(b)}
+                              className="inline-flex min-h-11 items-center gap-1.5 rounded-[10px] border border-line bg-white/[0.04] px-3 text-[12px] font-medium text-text hover:bg-white/[0.08]"
+                            >
+                              <span aria-hidden>⏱</span> Lancer le chrono
+                            </button>
+                          ) : null}
                         </span>
                       ) : null}
                     </li>
@@ -253,6 +264,7 @@ function SessionItem({ session, disabled }: { session: PlanSession; disabled: bo
           </AnimatePresence>
         </div>
       ) : null}
+      {timerBlock ? <WorkoutTimer block={timerBlock} onClose={() => setTimerBlock(null)} /> : null}
       <AnimatePresence initial={false}>
         {editing ? (
           <motion.div
