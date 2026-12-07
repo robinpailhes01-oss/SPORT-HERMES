@@ -15,7 +15,7 @@ Une seule question : **quelle est la bonne séance pour Robin aujourd'hui ?** La
 
 ## 1. Rassembler (toujours, dans cet ordre)
 1. **Aujourd'hui** : récup, durée de nuit, effort d'hier (API WHOOP si connectée, sinon dernier export `public/data/*.csv` ; s'il date de plus de 3 jours, le dire et demander la récup). Demander s'il a bu hier soir.
-2. **Les 7 derniers jours** : `public/data/plan.json` (séances `done`, `doneOn`, `note`) et `coach/log/` (charges, ressentis). Relever : combien de séances faites sur la semaine, quand a eu lieu la dernière séance de jambes lourdes, quelle a été la tendance de récup et de sommeil sur 3 jours.
+2. **Les 7 derniers jours** : `public/data/plan.json` (séances `done`, `doneOn`, `note`) et `coach/log/` (notes de séance, et surtout `coach/log/historique-charges.md` : toutes les charges avec récup, nuit et ressenti). Relever : combien de séances faites sur la semaine, quand a eu lieu la dernière séance de jambes lourdes, quelle a été la tendance de récup et de sommeil sur 3 jours.
 3. **Les objectifs** : semaine en cours dans `plan.json` (focus, séances restantes, séance bas du corps repoussée), prochain test (17 et 19 décembre), prise de masse jusqu'à début mars, Hyrox solo le 3 avril 2027, cible de 5 séances par semaine.
 
 ## 2. Décider (règles de `AGENTS.md`, qui gagne en cas de doute)
@@ -34,7 +34,7 @@ Un verdict en une phrase, puis la séance en 3 blocs A / B / C avec charges et d
 Si la séance change : modifie `public/data/plan.json` (ids stables, `timer` sur les blocs en tours), vérifie que le JSON reste valide, puis `git add public/data/plan.json coach/log && git commit -m "<ce qui a changé>" && git push`. Pas de modification d'une semaine déjà validée sans accord.
 
 ## 5. Le soir : le suivi
-Demande les charges réelles et le ressenti (trop facile, juste, dur, à la limite). WHOOP ne les fournit pas : une photo de l'onglet « Exercices » suffit. Note dans `coach/log/AAAA-Sxx.md` avec récup, nuit et ressenti. Coche la séance (`done`, `doneOn`, `note`).
+Demande les charges réelles et le ressenti (trop facile, juste, dur, à la limite). WHOOP ne les fournit pas : une photo de l'onglet « Exercices » suffit. Note dans `coach/log/AAAA-Sxx.md` et ajoute les lignes dans `coach/log/historique-charges.md`, avec récup, nuit et ressenti. Coche la séance (`done`, `doneOn`, `note`).
 Charge de travail = 1 à 2 reps en réserve. S'il a fini « dur », on garde. On monte de 2,5 kg après deux séances « juste » ou « facile », idéalement en vert. Compare toujours à un résultat fait **en état comparable**.
 
 ## 6. Le dimanche
