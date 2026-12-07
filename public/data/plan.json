@@ -132,13 +132,13 @@
               "id": "w0-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -153,15 +153,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -169,20 +169,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -331,7 +331,7 @@
               "id": "w1-haut",
               "title": "Gainage + Haut du corps",
               "type": "force",
-              "detail": "Gainage 15 min (Pallof, bûche, genoux, hollow) · bench 5×5 · circuit tractions, incliné, latérales",
+              "detail": "Gainage 15 min (plank row, bird dog, genoux, hollow) · bench 5×5 · circuit tractions, incliné, latérales",
               "durationMin": 40,
               "blocks": [
                 {
@@ -348,15 +348,15 @@
                 {
                   "label": "Gainage · anti-rotation",
                   "minutes": 4,
-                  "content": "2 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "2 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -364,20 +364,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -588,13 +588,13 @@
               "id": "w1-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -609,15 +609,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -625,20 +625,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -823,13 +823,13 @@
               "id": "w2-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -844,15 +844,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -860,20 +860,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -1091,13 +1091,13 @@
               "id": "w3-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -1112,15 +1112,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -1128,20 +1128,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -1326,13 +1326,13 @@
               "id": "w4-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -1347,15 +1347,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -1363,20 +1363,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -1570,13 +1570,13 @@
               "id": "w5-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -1591,15 +1591,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -1607,20 +1607,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -1805,13 +1805,13 @@
               "id": "w6-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -1826,15 +1826,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -1842,20 +1842,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -2073,13 +2073,13 @@
               "id": "w7-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -2094,15 +2094,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -2110,20 +2110,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -2308,13 +2308,13 @@
               "id": "w8-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -2329,15 +2329,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -2345,20 +2345,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -2543,13 +2543,13 @@
               "id": "w9-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -2564,15 +2564,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -2580,20 +2580,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -2787,13 +2787,13 @@
               "id": "w10-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -2808,15 +2808,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -2824,20 +2824,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -3055,13 +3055,13 @@
               "id": "w11-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -3076,15 +3076,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -3092,20 +3092,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -3290,13 +3290,13 @@
               "id": "w12-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -3311,15 +3311,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -3327,20 +3327,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }
@@ -3525,13 +3525,13 @@
               "id": "w13-gainage",
               "title": "Gainage — super séries",
               "type": "gainage",
-              "detail": "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+              "detail": "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
               "durationMin": 35,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 4,
-                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+                  "content": "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
                   "links": [
                     {
                       "label": "Bird dog",
@@ -3546,15 +3546,15 @@
                 {
                   "label": "Super série 1 · anti-rotation",
                   "minutes": 6,
-                  "content": "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+                  "content": "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
                   "links": [
                     {
-                      "label": "Pallof press",
-                      "url": "https://www.youtube.com/watch?v=vMv5vcJ3nAU"
+                      "label": "Plank row (renegade row)",
+                      "url": "https://www.youtube.com/watch?v=qmZJhocQVlM"
                     },
                     {
-                      "label": "Bûche (wood chop)",
-                      "url": "https://www.youtube.com/watch?v=WkxqAH6ywU4"
+                      "label": "Bird dog",
+                      "url": "https://www.youtube.com/watch?v=ZmW47SX0lts"
                     }
                   ],
                   "timer": {
@@ -3562,20 +3562,20 @@
                     "restBetweenRounds": 30,
                     "steps": [
                       {
-                        "label": "Pallof press · côté gauche",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté gauche",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Pallof press · côté droit",
-                        "reps": "8 à 10 · tenue 2 s"
+                        "label": "Plank row · côté droit",
+                        "reps": "5 · haltère léger, bassin stable"
                       },
                       {
-                        "label": "Bûche · côté gauche",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté gauche",
+                        "reps": "6 · tenue 5 s"
                       },
                       {
-                        "label": "Bûche · côté droit",
-                        "reps": "10, de haut en bas"
+                        "label": "Bird dog · côté droit",
+                        "reps": "6 · tenue 5 s"
                       }
                     ]
                   }

@@ -7,6 +7,7 @@ Liste vérifiée le 5 décembre 2026 : chaque identifiant existe (titre et chaî
 | Dead bug | https://www.youtube.com/watch?v=zJMNbNYYrsY | ActionSportPhysio | FR | https://www.youtube.com/watch?v=6n7ZWnV8snU |
 | Planche | https://www.youtube.com/watch?v=mZHi6FmOTm8 | ProTrainer | FR | https://www.youtube.com/watch?v=mv42eVXvMDc |
 | Planche latérale | https://www.youtube.com/watch?v=hAWS7C17uJY | ProTrainer | FR | https://www.youtube.com/watch?v=IP7y1SXv1E8 |
+| Plank row (renegade row, à l'haltère) | https://www.youtube.com/watch?v=qmZJhocQVlM | Elite Performance | EN | https://www.youtube.com/watch?v=kcQp0AmYeug |
 | Bird dog | https://www.youtube.com/watch?v=ZmW47SX0lts | Nxt Generation PHYSIO | FR | https://www.youtube.com/watch?v=ZCrnGuPQmUM |
 | Suitcase carry | https://www.youtube.com/watch?v=LJaq4BS7KpE | Squat University | EN | https://www.youtube.com/watch?v=T9A607GaR2w |
 | Hollow hold | https://www.youtube.com/watch?v=LBCaTGWOvQY | Monsieur Fonte | FR | https://www.youtube.com/watch?v=uZqTUwq96iU |

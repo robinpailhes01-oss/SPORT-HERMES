@@ -44,11 +44,11 @@ const WEEK1 = [
     title: "Gainage + Haut du corps",
     type: "force",
     durationMin: 40,
-    detail: "Gainage 15 min (Pallof, bûche, genoux, hollow) · bench 5×5 · circuit tractions, incliné, latérales",
+    detail: "Gainage 15 min (plank row, bird dog, genoux, hollow) · bench 5×5 · circuit tractions, incliné, latérales",
     blocks: [
       { label: "Gainage · échauffement", minutes: 2, content: "Chat-vache, bird dog lent (5 par côté)", links: [{ label: "Bird dog", url: YT + "ZmW47SX0lts" }] },
-      { label: "Gainage · anti-rotation", minutes: 4, content: "2 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
-        links: [{ label: "Pallof press", url: YT + "vMv5vcJ3nAU" }, { label: "Bûche (wood chop)", url: YT + "WkxqAH6ywU4" }] },
+      { label: "Gainage · anti-rotation", minutes: 4, content: "2 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
+        links: [{ label: "Plank row (renegade row)", url: YT + "qmZJhocQVlM" }, { label: "Bird dog", url: YT + "ZmW47SX0lts" }] },
       { label: "Gainage · suspension", minutes: 6, content: "3 tours, repos 45 s : hanging knee raise 6–8 reps sans élan + hollow hold 20 s",
         links: [{ label: "Hanging knee raise", url: YT + "TYSXSJQqBlI" }, { label: "Hollow hold", url: YT + "LBCaTGWOvQY" }] },
       { label: "Gainage · finisher", minutes: 3, content: "1 tour : planche longue 20 s + planche latérale 20 s par côté",
@@ -184,12 +184,12 @@ const GAINAGE = {
   type: "gainage",
   optional: true,
   durationMin: 35,
-  detail: "Anti-rotation (Pallof, bûche) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
+  detail: "Anti-rotation (plank row, bird dog) · suspension (toes-to-bar, hollow) · portés et sol · zone 2",
   blocks: [
-    { label: "Échauffement", minutes: 4, content: "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s, 5 tirages d'élastique à vide",
+    { label: "Échauffement", minutes: 4, content: "Chat-vache, rotations ouvertes 5/côté, bird dog lent 2×5, planche 15 s",
       links: [{ label: "Bird dog", url: YT + "ZmW47SX0lts" }, { label: "Planche", url: YT + "mZHi6FmOTm8" }] },
-    { label: "Super série 1 · anti-rotation", minutes: 6, content: "3 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
-      links: [{ label: "Pallof press", url: YT + "vMv5vcJ3nAU" }, { label: "Bûche (wood chop)", url: YT + "WkxqAH6ywU4" }] },
+    { label: "Super série 1 · anti-rotation", minutes: 6, content: "3 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
+      links: [{ label: "Plank row (renegade row)", url: YT + "qmZJhocQVlM" }, { label: "Bird dog", url: YT + "ZmW47SX0lts" }] },
     { label: "Super série 2 · suspension", minutes: 6, content: "3 tours, repos 45 s : toes-to-bar strict 5 reps sans élan (jaune bas ou nuit < 7 h : hanging knee raise) + hollow hold 20 s. Vert : 4e tour",
       links: [{ label: "Toes-to-bar strict", url: YT + "S2QVHl6DoNo" }, { label: "Hanging knee raise", url: YT + "TYSXSJQqBlI" }, { label: "Hollow hold", url: YT + "LBCaTGWOvQY" }] },
     { label: "Super série 3 · portés et sol", minutes: 7, content: "3 tours, repos 45 s : suitcase carry 20 m/côté (kettlebell 16 kg) + planche latérale 20–25 s/côté + planche longue 20 s",
@@ -205,7 +205,7 @@ const reps = (label, r) => ({ label, reps: r });
 const hold = (label, s) => ({ label, work: s });
 const lr = (label, make) => [make(`${label} · côté gauche`), make(`${label} · côté droit`)];
 const attach = (blocks, map) => blocks.forEach((b) => { if (map[b.label]) b.timer = map[b.label]; });
-const antiRot = (rounds) => ({ rounds, restBetweenRounds: 30, steps: [...lr("Pallof press", (l) => reps(l, "8 à 10 · tenue 2 s")), ...lr("Bûche", (l) => reps(l, "10, de haut en bas"))] });
+const antiRot = (rounds) => ({ rounds, restBetweenRounds: 30, steps: [...lr("Plank row", (l) => reps(l, "5 · haltère léger, bassin stable")), ...lr("Bird dog", (l) => reps(l, "6 · tenue 5 s"))] });
 attach(GAINAGE.blocks, {
   "Super série 1 · anti-rotation": antiRot(3),
   "Super série 2 · suspension": { rounds: 3, restBetweenRounds: 45, steps: [reps("Toes-to-bar strict", "5 reps, sans élan"), hold("Hollow hold", 20)] },
