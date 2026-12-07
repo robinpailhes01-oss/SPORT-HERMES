@@ -49,8 +49,8 @@ const WEEK1 = [
       { label: "Gainage · échauffement", minutes: 2, content: "Chat-vache, bird dog lent (5 par côté)", links: [{ label: "Bird dog", url: YT + "ZmW47SX0lts" }] },
       { label: "Gainage · anti-rotation", minutes: 4, content: "2 tours, repos 30 s : plank row à l'haltère léger 5/côté (pieds écartés, bassin qui ne tourne pas, 3 reps en réserve) + bird dog tenue 5 s, 6/côté",
         links: [{ label: "Plank row (renegade row)", url: YT + "qmZJhocQVlM" }, { label: "Bird dog", url: YT + "ZmW47SX0lts" }] },
-      { label: "Gainage · suspension", minutes: 6, content: "3 tours, repos 45 s : hanging knee raise 6–8 reps sans élan + hollow hold 20 s",
-        links: [{ label: "Hanging knee raise", url: YT + "TYSXSJQqBlI" }, { label: "Hollow hold", url: YT + "LBCaTGWOvQY" }] },
+      { label: "Gainage · suspension", minutes: 6, content: "3 tours, repos 45 s : toes-to-bar strict 5 reps sans élan (si ça casse : hanging knee raise 6–8) + hollow hold 20 s",
+        links: [{ label: "Toes-to-bar strict", url: YT + "S2QVHl6DoNo" }, { label: "Hanging knee raise", url: YT + "TYSXSJQqBlI" }, { label: "Hollow hold", url: YT + "LBCaTGWOvQY" }] },
       { label: "Gainage · finisher", minutes: 3, content: "1 tour : planche longue 20 s + planche latérale 20 s par côté",
         links: [{ label: "Planche longue", url: YT + "4hQmAsF9iL4" }, { label: "Planche latérale", url: YT + "hAWS7C17uJY" }] },
       { label: "A · Force", minutes: 12, content: "Développé couché : montée (par exemple 30 kg ×8, 40 kg ×5, 47,5 kg ×3), puis 5×5 @ 52,5 kg (2–3 reps en réserve), repos 2 min" },
@@ -214,7 +214,7 @@ attach(GAINAGE.blocks, {
 });
 attach(WEEK1.find((s) => s.key === "haut").blocks, {
   "Gainage · anti-rotation": antiRot(2),
-  "Gainage · suspension": { rounds: 3, restBetweenRounds: 45, steps: [reps("Hanging knee raise", "6 à 8 reps, sans élan"), hold("Hollow hold", 20)] },
+  "Gainage · suspension": { rounds: 3, restBetweenRounds: 45, steps: [reps("Toes-to-bar strict", "5 reps, sans élan"), hold("Hollow hold", 20)] },
   "Gainage · finisher": { rounds: 1, steps: [hold("Planche longue", 20), ...lr("Planche latérale", (l) => hold(l, 20))] },
   "A · Force": { rounds: 5, restBetweenRounds: 120, steps: [reps("Développé couché · 52,5 kg", "5 reps, 2 à 3 en réserve")] },
   "B · Hypertrophie": { rounds: 3, restBetweenRounds: 90, steps: [reps("Tractions strictes", "max −3"), reps("Développé incliné haltères", "10 reps · 2×18 kg"), reps("Élévations latérales", "15 reps")] },

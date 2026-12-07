@@ -385,8 +385,12 @@
                 {
                   "label": "Gainage · suspension",
                   "minutes": 6,
-                  "content": "3 tours, repos 45 s : hanging knee raise 6–8 reps sans élan + hollow hold 20 s",
+                  "content": "3 tours, repos 45 s : toes-to-bar strict 5 reps sans élan (si ça casse : hanging knee raise 6–8) + hollow hold 20 s",
                   "links": [
+                    {
+                      "label": "Toes-to-bar strict",
+                      "url": "https://www.youtube.com/watch?v=S2QVHl6DoNo"
+                    },
                     {
                       "label": "Hanging knee raise",
                       "url": "https://www.youtube.com/watch?v=TYSXSJQqBlI"
@@ -401,8 +405,8 @@
                     "restBetweenRounds": 45,
                     "steps": [
                       {
-                        "label": "Hanging knee raise",
-                        "reps": "6 à 8 reps, sans élan"
+                        "label": "Toes-to-bar strict",
+                        "reps": "5 reps, sans élan"
                       },
                       {
                         "label": "Hollow hold",
