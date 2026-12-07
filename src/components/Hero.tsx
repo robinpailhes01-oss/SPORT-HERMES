@@ -4,7 +4,7 @@ import { useDashboard } from "@/state/dashboard";
 import { RecoveryRing } from "./RecoveryRing";
 import { AnimatedNumber } from "./AnimatedNumber";
 import { Button } from "./ui/button";
-import { recoveryZone, signalReading, VERDICTS, zoneColor, type SignalKey } from "@/lib/metrics";
+import { recoveryZone, signalReading, STALE_VERDICT, VERDICTS, zoneColor, type SignalKey } from "@/lib/metrics";
 import { allTests, sessionMark, weekFor } from "@/lib/plan";
 import { formatDayLong, formatDuration, formatNumber, formatSleep, relativeDay } from "@/lib/format";
 import { color, duration, ease, load } from "@/lib/tokens";
@@ -17,7 +17,8 @@ export function Hero() {
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const day = model.byDay.get(selected);
   const zone = recoveryZone(day?.recovery);
-  const verdict = VERDICTS[zone];
+  const stale = day?.recovery == null && selected > model.lastData;
+  const verdict = stale ? STALE_VERDICT : VERDICTS[zone];
   const canPrev = selected > model.first;
   const canNext = selected < model.today;
   const sleepTarget = plan?.targets.sleepMinutes ?? 450;

@@ -22,6 +22,11 @@ import { useKeyboardNav } from "@/hooks/useKeyboardNav";
 import { startIntro } from "@/hooks/motion";
 import { color } from "@/lib/tokens";
 
+function localDay(): string {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
 type Status =
   | { kind: "loading" }
   | { kind: "error"; message: string; detail?: string }
@@ -48,7 +53,12 @@ export default function App() {
   }, [attempt]);
 
   const retry = useCallback(() => setAttempt((a) => a + 1), []);
-  const model = useMemo(() => (status.kind === "ready" ? buildModel(status.data.whoop) : null), [status]);
+  const model = useMemo(() => {
+    if (status.kind !== "ready") return null;
+    // ?asof=… rejoue un jour passé : on ne rallonge pas les données dans ce cas
+    const replay = new URLSearchParams(window.location.search).has("asof");
+    return buildModel(status.data.whoop, replay ? undefined : localDay());
+  }, [status]);
 
   return (
     <MotionConfig reducedMotion="user">

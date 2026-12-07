@@ -58,6 +58,14 @@ export const VERDICTS: Record<RecoveryZone, Verdict> = {
   },
 };
 
+/** Jour sans export WHOOP importé : on ne devine rien, on le dit. */
+export const STALE_VERDICT: Verdict = {
+  title: "Récup du jour pas encore importée.",
+  advice: "Envoie ton dernier export WHOOP, ou ton score, et je cale la séance sur ta forme.",
+  strain: null,
+  prefer: [],
+};
+
 // ─── Modèle dérivé ───
 export interface Model {
   days: DayMetrics[];
@@ -66,12 +74,33 @@ export interface Model {
   workouts: Workout[];
   journal: JournalAnswer[];
   first: DayKey;
+  /** aujourd'hui (date réelle si l'export a du retard) */
   today: DayKey;
+  /** dernier jour réellement présent dans l'export WHOOP */
+  lastData: DayKey;
 }
 
-export function buildModel(data: Dataset): Model | null {
+const MAX_STALE_DAYS = 30;
+
+/**
+ * `now` = date réelle du téléphone. Si l'export WHOOP a du retard, les jours manquants sont ajoutés
+ * (sans mesures) pour que « aujourd'hui » soit le vrai jour : le plan, les cases et le gainage
+ * du jour restent visibles et cochables sans attendre un nouvel export.
+ */
+export function buildModel(data: Dataset, now?: DayKey): Model | null {
   if (!data.days.length) return null;
-  const byDay = new Map(data.days.map((d) => [d.date, d]));
+  const lastData = data.days[data.days.length - 1].date;
+  let days = data.days;
+  if (now && now > lastData) {
+    const gap = Math.min(dayOrdinal(now) - dayOrdinal(lastData), MAX_STALE_DAYS);
+    const extra: DayMetrics[] = Array.from({ length: gap }, (_, i) => ({
+      date: addDays(lastData, i + 1), cycleStart: "", recovery: null, rhr: null, hrv: null, strain: null,
+      respiratoryRate: null, sleepPerformance: null, asleepMin: null, sleepNeedMin: null, sleepDebtMin: null,
+      sleepConsistency: null, sleepOnsetMin: null, wakeMin: null,
+    }));
+    days = [...data.days, ...extra];
+  }
+  const byDay = new Map(days.map((d) => [d.date, d]));
   const workoutsByDay = new Map<DayKey, Workout[]>();
   for (const w of data.workouts) {
     const list = workoutsByDay.get(w.date) ?? [];
@@ -79,13 +108,14 @@ export function buildModel(data: Dataset): Model | null {
     workoutsByDay.set(w.date, list);
   }
   return {
-    days: data.days,
+    days,
     byDay,
     workoutsByDay,
     workouts: data.workouts,
     journal: data.journal,
     first: data.days[0].date,
-    today: data.days[data.days.length - 1].date,
+    today: days[days.length - 1].date,
+    lastData,
   };
 }
 

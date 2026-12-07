@@ -16,6 +16,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const START = "2026-12-07"; // lundi
 const DAYS = 90;
 const HYROX = "2027-04-03";
+const YT = "https://www.youtube.com/watch?v=";
 
 const pad = (n) => String(n).padStart(2, "0");
 const ord = (d) => { const [y, m, x] = d.split("-").map(Number); return Math.round(Date.UTC(y, m - 1, x) / 864e5); };
@@ -40,17 +41,24 @@ const WEEK1 = [
   },
   {
     key: "haut",
-    title: "Haut du corps — Bench",
+    title: "Gainage + Haut du corps",
     type: "force",
-    durationMin: 35,
-    detail: "Bench 5×5 · tractions + incliné haltères · rameur Z2",
+    durationMin: 40,
+    detail: "Gainage 15 min (Pallof, bûche, genoux, hollow) · bench 5×5 · circuit tractions, incliné, latérales",
     blocks: [
-      { label: "A · Force", minutes: 12, content: "Développé couché : montée, puis 5×5 @ 52,5 kg (2–3 reps en réserve)" },
-      { label: "B · Hypertrophie", minutes: 13, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · tractions strictes (max −2) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15" },
-      { label: "C · Cardio", minutes: 10, content: "Rameur 10 min en zone 2, cadence 22–24" },
+      { label: "Gainage · échauffement", minutes: 2, content: "Chat-vache, bird dog lent (5 par côté)", links: [{ label: "Bird dog", url: YT + "ZmW47SX0lts" }] },
+      { label: "Gainage · anti-rotation", minutes: 4, content: "2 tours, repos 30 s : Pallof press à l'élastique 8–10/côté (tenue 2 s) + bûche à l'élastique de haut en bas 10/côté",
+        links: [{ label: "Pallof press", url: YT + "vMv5vcJ3nAU" }, { label: "Bûche (wood chop)", url: YT + "WkxqAH6ywU4" }] },
+      { label: "Gainage · suspension", minutes: 6, content: "3 tours, repos 45 s : hanging knee raise 6–8 reps sans élan + hollow hold 20 s",
+        links: [{ label: "Hanging knee raise", url: YT + "TYSXSJQqBlI" }, { label: "Hollow hold", url: YT + "LBCaTGWOvQY" }] },
+      { label: "Gainage · finisher", minutes: 3, content: "1 tour : planche longue 20 s + planche latérale 20 s par côté",
+        links: [{ label: "Planche longue", url: YT + "4hQmAsF9iL4" }, { label: "Planche latérale", url: YT + "hAWS7C17uJY" }] },
+      { label: "A · Force", minutes: 12, content: "Développé couché : montée (par exemple 30 kg ×8, 40 kg ×5, 47,5 kg ×3), puis 5×5 @ 52,5 kg (2–3 reps en réserve), repos 2 min" },
+      { label: "B · Hypertrophie", minutes: 13, content: "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · tractions strictes (max −3 après les genoux) + développé incliné haltères 10 (2×18 kg) + élévations latérales 15" },
+      { label: "Option cardio", minutes: 10, content: "Rameur 10 min en zone 2, seulement si tu as encore de l'énergie" },
     ],
-    lowEnergy: "Bench 3×5 @ 47,5 kg + tractions 3×5 + 10 min de rameur facile",
-    source: "Bench à volume : CrossFit Linchpin 01/12/2026, adapté",
+    lowEnergy: "gainage seul (15 min), ou bench 3×5 @ 47,5 kg + tractions 3×5 + 10 min de rameur facile",
+    source: "Gainage : recherche sur le tronc · bench à volume : CrossFit Linchpin 01/12/2026, adapté",
   },
   {
     key: "halt",
@@ -170,7 +178,6 @@ const BLOCKS = [
 ];
 
 // ─── Séance gainage (jour jaune), au choix chaque semaine ───
-const YT = "https://www.youtube.com/watch?v=";
 const GAINAGE = {
   key: "gainage",
   title: "Gainage — super séries",
