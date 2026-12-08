@@ -31,6 +31,8 @@ AUTH_URL = os.environ.get("WHOOP_AUTH_URL", "https://api.prod.whoop.com/oauth/oa
 TOKEN_URL = os.environ.get("WHOOP_TOKEN_URL", "https://api.prod.whoop.com/oauth/oauth2/token")
 API = os.environ.get("WHOOP_API_BASE", "https://api.prod.whoop.com/developer")
 REDIRECT = "http://localhost:8080/callback"
+# WHOOP (derrière un pare-feu) peut refuser le nom par défaut de Python : on se présente clairement
+UA = {"User-Agent": "coach-hermes/1.0 (+personal use)", "Accept": "application/json"}
 SCOPES = "offline read:recovery read:cycles read:sleep read:workout read:profile read:body_measurement"
 
 
@@ -70,12 +72,13 @@ def post_token(form: dict) -> dict:
     body = urllib.parse.urlencode(
         {**form, "client_id": env["WHOOP_CLIENT_ID"], "client_secret": env["WHOOP_CLIENT_SECRET"]}
     ).encode()
-    req = urllib.request.Request(TOKEN_URL, data=body, headers={"Content-Type": "application/x-www-form-urlencoded"})
+    req = urllib.request.Request(TOKEN_URL, data=body, headers={"Content-Type": "application/x-www-form-urlencoded", **UA})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
-        sys.exit(f"WHOOP a refusé la demande de jeton ({e.code}). Relance « connect » si ça persiste.")
+        detail = e.read().decode("utf-8", "replace")[:300].replace(body.decode()[:0], "")
+        sys.exit(f"WHOOP a refusé la demande de jeton ({e.code}). Réponse : {detail}\nRelance « connect » pour obtenir une nouvelle autorisation.")
 
 
 def save_tokens(tok: dict, old: dict | None = None) -> dict:
@@ -149,7 +152,7 @@ def access_token() -> str:
 # ───────────────────────── lecture de l'API ─────────────────────────
 def get(path: str, token: str, **params) -> dict:
     url = f"{API}{path}" + ("?" + urllib.parse.urlencode(params) if params else "")
-    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", **UA})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
