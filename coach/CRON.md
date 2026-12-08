@@ -9,3 +9,8 @@
 5. **La pesée** — « Les lundi, mercredi et vendredi à 10h45, rappelle-moi de me peser. »
 
 Garde-les peu nombreux : trop de messages et tu couperas les notifications.
+
+## Avec WHOOP connecté (à ajouter ensuite)
+6. **La synchro** — « Toutes les 3 heures, lance `python3 coach/whoop/whoop.py sync` dans ~/coach. »
+7. **Le brief dès que la récup est là** — « Tous les jours entre 10h et 13h, dès que `coach/data/whoop-latest.md` montre la récup du jour, envoie-moi sur Telegram la séance adaptée (récup, nuit, 7 derniers jours, objectifs) en 5 lignes. »
+8. **L'alerte repos** — « Chaque soir à 21h, si les Repères de whoop-latest.md montrent une récup en baisse 3 jours ou 2 nuits courtes, préviens-moi en une phrase. »

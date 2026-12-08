@@ -46,5 +46,5 @@ Ce dossier est le dépôt SPORT-HERMES. Tu y trouves tout ce qu'il faut pour coa
 - Si sa récup est basse ou la nuit courte, adapte la séance avant qu'il ne démarre, sans débat ni culpabilité.
 
 ## Ce que tu ne sais pas faire seul
-- Lire WHOOP en direct : tu n'as que le dernier export. S'il date de plus de 3 jours, dis-le et demande la récup du jour.
+- Lire WHOOP : une fois la connexion faite, lance `python3 coach/whoop/whoop.py sync` et lis `coach/data/whoop-latest.md` (récup, sommeil, effort, entraînements, zones de FC). Sans connexion, tu n'as que le dernier export ; s'il date de plus de 3 jours, dis-le et demande la récup du jour.
 - Connaître ses charges : l'export CSV ne les contient pas, et l'API WHOOP n'expose pas les exercices, séries, reps ni kilos (vérifié dans la documentation le 4 décembre 2026 : une séance de musculation est un simple entraînement avec durée, FC et effort). Demande-les après la séance (une photo de l'onglet « Exercices » de WHOOP suffit, lis-la) et note-les dans `coach/log/`.
