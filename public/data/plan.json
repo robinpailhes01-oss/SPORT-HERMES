@@ -508,29 +508,73 @@
             },
             {
               "id": "w1-halt",
-              "title": "Haltéro + full body",
-              "type": "hypertrophie",
-              "detail": "E5MOM power clean · goblet squat + bras · SkiErg Z2",
+              "title": "Hyrox long — Ergs, swings & tractions",
+              "type": "hyrox",
+              "detail": "WOD 3 tours pour le temps : rameur 500 m · swings 21 · tractions 12 · SkiErg 500 m · gainage",
               "durationMin": 35,
               "blocks": [
                 {
-                  "label": "A · Haltéro",
-                  "minutes": 15,
-                  "content": "Toutes les 5 min × 3 : 3 power cleans @ 60 → 62,5 → 65 kg (70 kg est passé le 4 déc. mais dur à 68 % de récup : on reste un cran dessous tant que ce n'est pas vert), puis dans le temps restant 8 rows haltère/bras + 10 pompes"
+                  "label": "Échauffement",
+                  "minutes": 5,
+                  "content": "Rameur facile 3 min, puis swings kettlebell 16 kg 2×10"
                 },
                 {
-                  "label": "B · Hypertrophie",
-                  "minutes": 12,
-                  "content": "Circuit, 3 tours : enchaîne les 3 exercices sans pause, repos 90 s à la fin du tour · goblet squat 10 (un haltère lourd) + curl haltères 12 + extensions triceps 12"
+                  "label": "WOD · 3 tours pour le temps",
+                  "minutes": 22,
+                  "content": "3 tours, repos 1 min entre les tours, allure soutenue mais tenable (cible ~18–22 min) : rameur 500 m + swings kettlebell 24 kg ×21 + tractions ×12 (strictes ou avec les genoux si les avant-bras lâchent) + SkiErg 500 m",
+                  "timer": {
+                    "rounds": 3,
+                    "restBetweenRounds": 60,
+                    "steps": [
+                      {
+                        "label": "Rameur",
+                        "reps": "500 m"
+                      },
+                      {
+                        "label": "Swings kettlebell 24 kg",
+                        "reps": "21"
+                      },
+                      {
+                        "label": "Tractions",
+                        "reps": "12 · strictes, ou genoux si le grip lâche"
+                      },
+                      {
+                        "label": "SkiErg",
+                        "reps": "500 m"
+                      }
+                    ]
+                  }
                 },
                 {
-                  "label": "C · Cardio",
-                  "minutes": 8,
-                  "content": "SkiErg 8 min en zone 2"
+                  "label": "Finisher gainage",
+                  "minutes": 5,
+                  "content": "2 tours : planche 40 s + hollow hold 30 s + planche latérale 20 s/côté",
+                  "timer": {
+                    "rounds": 2,
+                    "restBetweenRounds": 20,
+                    "steps": [
+                      {
+                        "label": "Planche",
+                        "work": 40
+                      },
+                      {
+                        "label": "Hollow hold",
+                        "work": 30
+                      },
+                      {
+                        "label": "Planche latérale · gauche",
+                        "work": 20
+                      },
+                      {
+                        "label": "Planche latérale · droite",
+                        "work": 20
+                      }
+                    ]
+                  }
                 }
               ],
-              "lowEnergy": "Power clean technique 5×2 @ 45 kg + 3 tours de rows/pompes, sans le front squat",
-              "source": "E5MOM squat cleans : CrossFit Linchpin 27/11/2026, allégé pour l'altitude",
+              "lowEnergy": "WOD en 2 tours, allure facile, tractions avec les genoux, sans finisher",
+              "source": "Format inspiré de « Helen » (bibliothèque W052), adapté sans course : rameur et SkiErg à la place",
               "done": false,
               "doneOn": null,
               "note": null
