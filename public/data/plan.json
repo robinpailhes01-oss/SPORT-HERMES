@@ -787,9 +787,9 @@
               "lowEnergy": "planche, planche latérale et bird dog en 2 tours faciles, puis 20 min de zone 2",
               "source": "Recherche sur le tronc et le gainage, vidéos de démonstration choisies pour chaque exercice",
               "optional": true,
-              "done": false,
-              "doneOn": null,
-              "note": null
+              "done": true,
+              "doneOn": "2026-12-11",
+              "note": "Récup 43 % (jaune). Gainage fait : toes-to-bar strict, hollow hold, V-ups, planches. Footing non fait. Ajout : strict press 4×5 (40/40/42,5/42,5 kg, 5e rep à 42,5 dur) + test 1RM 53 kg."
             }
           ],
           "tests": []
