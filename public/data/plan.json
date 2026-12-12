@@ -508,73 +508,47 @@
             },
             {
               "id": "w1-halt",
-              "title": "Hyrox long — Ergs, swings & tractions",
+              "title": "Haltéro + jambes + For time (snatch, step-ups, run)",
               "type": "hyrox",
-              "detail": "WOD 3 tours pour le temps : rameur 500 m · swings 21 · tractions 12 · SkiErg 500 m · gainage",
-              "durationMin": 35,
+              "detail": "Power clean 3×3 · front squat 3×5 · for time 6 tours : run, snatch haltère, step-ups",
+              "durationMin": 36,
               "blocks": [
                 {
                   "label": "Échauffement",
                   "minutes": 5,
-                  "content": "Rameur facile 3 min, puis swings kettlebell 16 kg 2×10"
+                  "content": "Rameur facile 2 min, squat à vide ×10, power clean barre à vide 2×5"
                 },
                 {
-                  "label": "WOD · 3 tours pour le temps",
-                  "minutes": 22,
-                  "content": "3 tours, repos 1 min entre les tours, allure soutenue mais tenable (cible ~18–22 min) : rameur 500 m + swings kettlebell 24 kg ×21 + tractions ×12 (strictes ou avec les genoux si les avant-bras lâchent) + SkiErg 500 m",
-                  "timer": {
-                    "rounds": 3,
-                    "restBetweenRounds": 60,
-                    "steps": [
-                      {
-                        "label": "Rameur",
-                        "reps": "500 m"
-                      },
-                      {
-                        "label": "Swings kettlebell 24 kg",
-                        "reps": "21"
-                      },
-                      {
-                        "label": "Tractions",
-                        "reps": "12 · strictes, ou genoux si le grip lâche"
-                      },
-                      {
-                        "label": "SkiErg",
-                        "reps": "500 m"
-                      }
-                    ]
-                  }
+                  "label": "A · Haltéro + jambes",
+                  "minutes": 13,
+                  "content": "Power clean 3×3 @ 60 → 65 → 67,5 kg (70 kg sur la 3e série si les deux premières sont rapides), repos 90 s · puis front squat 3×5 @ 60 kg, repos 2 min"
                 },
                 {
-                  "label": "Finisher gainage",
-                  "minutes": 5,
-                  "content": "2 tours : planche 40 s + hollow hold 30 s + planche latérale 20 s/côté",
+                  "label": "B · For time",
+                  "minutes": 18,
+                  "content": "6 tours pour le temps, cap 18 min : 1 tour de piste en run (≈ 400 m, à confirmer) + 15 snatchs haltère 22,5 kg (en alternant les bras ; 15 kg si le grip lâche) + 10 step-ups over box. Version d'origine : 10 tours, cap 35 min.",
                   "timer": {
-                    "rounds": 2,
-                    "restBetweenRounds": 20,
+                    "rounds": 6,
+                    "restBetweenRounds": 0,
                     "steps": [
                       {
-                        "label": "Planche",
-                        "work": 40
+                        "label": "Run",
+                        "reps": "1 tour (≈ 400 m)"
                       },
                       {
-                        "label": "Hollow hold",
-                        "work": 30
+                        "label": "Snatch haltère",
+                        "reps": "15 · 22,5 kg, bras alternés"
                       },
                       {
-                        "label": "Planche latérale · gauche",
-                        "work": 20
-                      },
-                      {
-                        "label": "Planche latérale · droite",
-                        "work": 20
+                        "label": "Step-ups over box",
+                        "reps": "10"
                       }
                     ]
                   }
                 }
               ],
-              "lowEnergy": "WOD en 2 tours, allure facile, tractions avec les genoux, sans finisher",
-              "source": "Format inspiré de « Helen » (bibliothèque W052), adapté sans course : rameur et SkiErg à la place",
+              "lowEnergy": "Bloc A seulement avec power clean technique 5×2 @ 45 kg, puis 3 tours du B avec haltère de 15 kg",
+              "source": "For time « 10 rounds : run, 15 DB snatch, 10 box step-ups over » (photo envoyée par Robin, source non précisée), réduit à 6 tours pour tenir en 36 min",
               "done": false,
               "doneOn": null,
               "note": null
