@@ -508,9 +508,9 @@
             },
             {
               "id": "w1-halt",
-              "title": "Haltéro + jambes + For time (snatch, step-ups, run)",
+              "title": "Haltéro + jambes + For time (SkiErg, snatch, step-ups)",
               "type": "hyrox",
-              "detail": "Power clean 3×3 · front squat 3×5 · for time 6 tours : run, snatch haltère, step-ups",
+              "detail": "Power clean 3×3 · front squat 3×5 · for time 6 tours : SkiErg 300 m, snatch haltère, step-ups",
               "durationMin": 36,
               "blocks": [
                 {
@@ -526,14 +526,14 @@
                 {
                   "label": "B · For time",
                   "minutes": 18,
-                  "content": "6 tours pour le temps, cap 18 min : 1 tour de piste en run (≈ 400 m, à confirmer) + 15 snatchs haltère 22,5 kg (en alternant les bras ; 15 kg si le grip lâche) + 10 step-ups over box. Version d'origine : 10 tours, cap 35 min.",
+                  "content": "6 tours pour le temps, cap 18 min : SkiErg 300 m (à la place du tour de piste en run) + 15 snatchs haltère 22,5 kg (en alternant les bras ; 15 kg si le grip lâche) + 10 step-ups over box. Version d'origine : 10 tours avec 1 tour de run (300 m), cap 35 min.",
                   "timer": {
                     "rounds": 6,
                     "restBetweenRounds": 0,
                     "steps": [
                       {
-                        "label": "Run",
-                        "reps": "1 tour (≈ 400 m)"
+                        "label": "SkiErg",
+                        "reps": "300 m"
                       },
                       {
                         "label": "Snatch haltère",
@@ -548,7 +548,7 @@
                 }
               ],
               "lowEnergy": "Bloc A seulement avec power clean technique 5×2 @ 45 kg, puis 3 tours du B avec haltère de 15 kg",
-              "source": "For time « 10 rounds : run, 15 DB snatch, 10 box step-ups over » (photo envoyée par Robin, source non précisée), réduit à 6 tours pour tenir en 36 min",
+              "source": "For time « 10 rounds : run, 15 DB snatch, 10 box step-ups over » (photo envoyée par Robin, source non précisée), réduit à 6 tours, run remplacé par 300 m de SkiErg",
               "done": false,
               "doneOn": null,
               "note": null
