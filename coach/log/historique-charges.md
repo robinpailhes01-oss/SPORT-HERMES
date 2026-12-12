@@ -31,8 +31,8 @@ WHOOP ne fournit pas les exercices ni les kilos : ces chiffres viennent de Robin
 | 08/12 | Soulevé de terre roumain, haltères 3×10 | 55 / 55 / « 555 » kg (faute de frappe, 55 supposé) | 93 % | idem | grip limitant (avant-bras brûlés) | fait (capture) |
 | 08/12 | Mollets debout 3×15 | 55 kg | 93 % | idem | n.c. | fait (capture) |
 | 08/12 | Rameur zone 2 | 2 300 m en 10 min (≈ 2:10/500 m) | 93 % | idem | plus soutenu que la zone 2 prévue | fait (dit par Robin) |
-| 11/12 | Strict press, 4×5 | 40 / 40 / 42,5 / 42,5 kg × 5 | 43 % | n.c. | n.c. | fait (capture WHOOP, séance « ABDO ») |
-| 11/12 | Strict press, test 1RM | 53 kg (dit par Robin, à confirmer : s'agit-il du strict press ?) | 43 % | n.c. | n.c. | fait, à récup jaune : repère, pas référence |
+| 11/12 | Strict press, 4×5 | 40 / 40 / 42,5 / 42,5 kg × 5 | 43 % | n.c. | dur sur la 5e rep à 42,5 kg | fait (capture WHOOP, séance « ABDO ») |
+| 11/12 | Strict press, test 1RM | 53 kg (dit par Robin, vocal : « ça va aller », moins violent que des squats) | 43 % | n.c. | « ça va » | fait, à récup jaune : repère, pas référence |
 
 ## Lecture actuelle
 - Clean : 70 kg × 3 à 68 % de récup, fini « dur ». On ne le prend pas comme charge de travail. Charge de la semaine 1 : 60 → 62,5 → 65 kg, on remonte quand un jour vert se présente.
